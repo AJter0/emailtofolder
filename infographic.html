@@ -6,7 +6,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Email to Folder — Interactive Workflow Infographic</title>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Prompt:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Prompt:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
   <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
   <style>
     :root{--bg:#ffffff;--bg2:#f5f5f7;--ink:#1d1d1f;--mute:#6e6e73;--line:rgba(0,0,0,.1);--card:rgba(255,255,255,.7);--brand:#0a84ff;--teal:#30d5c8;--vio:#8a5cff;
@@ -18,7 +18,7 @@
       font-family: 'Prompt', Inter, system-ui, sans-serif;
     }
     html[lang=th] body{font-family:Prompt,Inter,system-ui,sans-serif}
-    html[lang=th] .en,html[lang=en] .th{display:none}
+    html[lang=th] .en,html[lang=th] .ko,html[lang=en] .th,html[lang=en] .ko,html[lang=ko] .th,html[lang=ko] .en{display:none}
     a{color:inherit;text-decoration:none}
     .mono {
       font-family: 'JetBrains Mono', monospace;
@@ -38,7 +38,7 @@
     .r{display:flex;gap:8px;align-items:center}
     .lang{display:flex;background:var(--bg2);border-radius:999px;padding:2px}
     .lang button{border:0;background:none;color:var(--mute);font-weight:600;font-size:12px;font-family:inherit;padding:5px 11px;border-radius:999px;cursor:pointer;transition:.3s}
-    html[lang=th] [data-l=th],html[lang=en] [data-l=en]{background:var(--ink);color:var(--bg)}
+    html[lang=th] [data-l=th],html[lang=en] [data-l=en],html[lang=ko] [data-l=ko]{background:var(--ink);color:var(--bg)}
     .btn{position:relative;overflow:hidden;display:inline-block;background:var(--brand);color:#fff;padding:14px 28px;border-radius:999px;font-weight:600;font-size:16px;transition:transform .3s,box-shadow .3s}
     .btn:hover{transform:scale(1.05);box-shadow:0 10px 40px rgba(10,132,255,.5)}
     .btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);animation:shim 3.5s infinite}
@@ -114,7 +114,8 @@ html[lang=en] .nav{font-family:'Inter','Prompt',system-ui,-apple-system,sans-ser
 .nav .r{display:flex;gap:8px;align-items:center;flex-shrink:0}
 .nav .lang{display:flex;background:#f5f5f7;border-radius:999px;padding:2px}
 .nav .lang button{border:0;background:none;color:#6e6e73;font-weight:600;font-size:12px;font-family:inherit;padding:5px 11px;border-radius:999px;cursor:pointer;transition:.3s;line-height:1.4}
-html[lang=th] .nav [data-l=th],html[lang=en] .nav [data-l=en]{background:#1d1d1f;color:#ffffff}
+html[lang=th] .nav [data-l=th],html[lang=en] .nav [data-l=en],html[lang=ko] .nav [data-l=ko]{background:#1d1d1f;color:#ffffff}
+html[lang=ko] body,html[lang=ko] button,html[lang=ko] input,html[lang=ko] select,html[lang=ko] textarea,html[lang=ko] .nav{font-family:'Noto Sans KR','Inter','Prompt',system-ui,-apple-system,sans-serif}
 .nav .btn.sm{position:relative;overflow:hidden;display:inline-block;color:#fff;padding:9px 18px;border-radius:999px;font-weight:600;font-size:13px;line-height:1.4;text-decoration:none;white-space:nowrap;transition:transform .3s,box-shadow .3s}
 .nav .btn.sm:hover{transform:scale(1.04);box-shadow:0 10px 34px rgba(10,132,255,.45)}
 @media(max-width:1120px){.nav .links{gap:9px;font-size:12px}}
@@ -125,8 +126,8 @@ html[lang=th] .nav [data-l=th],html[lang=en] .nav [data-l=en]{background:#1d1d1f
   <div id="bar"></div>
   <div class="nav">
 <a href="index.html#top" class="logo"><img src="favicon.svg" class="logo-mark" alt="Email to Folder Logo" width="28" height="28"><span class="logo-txt">emailtofolder<span class="logo-tld">.com</span></span></a>
-<div class="links"><a href="index.html#features"><span class="th">จุดเด่น</span><span class="en">Features</span></a><a href="index.html#how"><span class="th">วิธีทำงาน</span><span class="en">How it works</span></a><a href="status.html"><span class="th">สถานะอีเมล</span><span class="en">Status</span></a><a href="extension.html"><span class="th">ส่วนขยาย Chrome</span><span class="en">Chrome Plugin</span></a><a href="infographic.html" class="active"><span class="th">อินโฟกราฟิก</span><span class="en">Infographic</span></a><a href="articles/"><span class="th">บทความ</span><span class="en">Articles</span></a><a href="game.html"><span class="th">มินิเกม</span><span class="en">Mini Game</span></a><a href="index.html#download"><span class="th">ดาวน์โหลด</span><span class="en">Download</span></a><a href="index.html#contact"><span class="th">ติดต่อ</span><span class="en">Contact</span></a></div>
-<div class="r"><div class="lang"><button data-l="th">TH</button><button data-l="en">EN</button></div><a class="btn sm" href="index.html#download" style="background:linear-gradient(135deg,var(--brand),var(--vio))"><span class="th">ดาวน์โหลดฟรี</span><span class="en">Free Download</span></a></div>
+<div class="links"><a href="index.html#features"><span class="th">จุดเด่น</span><span class="en">Features</span><span class="ko">주요 기능</span></a><a href="index.html#how"><span class="th">วิธีทำงาน</span><span class="en">How it works</span><span class="ko">작동 방식</span></a><a href="status.html"><span class="th">สถานะอีเมล</span><span class="en">Status</span><span class="ko">서버 상태</span></a><a href="extension.html"><span class="th">ส่วนขยาย Chrome</span><span class="en">Chrome Plugin</span><span class="ko">Chrome 확장 프로그램</span></a><a href="infographic.html" class="active"><span class="th">อินโฟกราฟิก</span><span class="en">Infographic</span><span class="ko">인포그래픽</span></a><a href="articles/"><span class="th">บทความ</span><span class="en">Articles</span><span class="ko">기술 문서</span></a><a href="game.html"><span class="th">มินิเกม</span><span class="en">Mini Game</span><span class="ko">미니게임</span></a><a href="index.html#download"><span class="th">ดาวน์โหลด</span><span class="en">Download</span><span class="ko">다운로드</span></a><a href="index.html#contact"><span class="th">ติดต่อ</span><span class="en">Contact</span><span class="ko">문의하기</span></a></div>
+<div class="r"><div class="lang"><button data-l="th">TH</button><button data-l="en">EN</button><button data-l="ko">KO</button></div><a class="btn sm" href="index.html#download" style="background:linear-gradient(135deg,var(--brand),var(--vio))"><span class="th">ดาวน์โหลดฟรี</span><span class="en">Free Download</span><span class="ko">무료 다운로드</span></a></div>
 </div>
 
   <!-- Header Section -->
@@ -693,7 +694,7 @@ html[lang=th] .nav [data-l=th],html[lang=en] .nav [data-l=en]{background:#1d1d1f
 
     (function(){
       var h=document.documentElement,l="th";
-      try{var s=localStorage.getItem("lang");if(s==="th"||s==="en")l=s}catch(e){}
+      try{var s=localStorage.getItem("lang");if(s==="th"||s==="en"||s==="ko")l=s}catch(e){}
       function set(x){h.lang=x;try{localStorage.setItem("lang",x)}catch(e){}}
       set(l);
       document.querySelectorAll(".lang button").forEach(function(b){b.onclick=function(){set(b.dataset.l)}});
@@ -705,7 +706,7 @@ html[lang=th] .nav [data-l=th],html[lang=en] .nav [data-l=en]{background:#1d1d1f
     })();
   </script>
 
-  <div class="gh"><a href="https://github.com" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="th">เว็บไซต์นี้โฮสต์ด้วย GitHub</span><span class="en">This website is hosted on GitHub</span></a></div>
+  <div class="gh"><a href="https://github.com" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="th">เว็บไซต์นี้โฮสต์ด้วย GitHub</span><span class="en">This website is hosted on GitHub</span><span class="ko">이 웹사이트는 GitHub에서 호스팅됩니다</span></a></div>
   <footer class="dk"><div class="wrap"><div>© 2026 Email to Folder Dev Team · emailtofolder.com</div><div>Bangkok, Thailand · 094-562-0859</div></div></footer>
 </body>
 </html>

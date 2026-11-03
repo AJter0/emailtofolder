@@ -20,7 +20,7 @@
 <meta property="og:description" content="เกม 2D Pixel ผจญภัยส่งอีเมลข้ามเซิร์ฟเวอร์ หลบไวรัสและสแปม เก็บคะแนนและทำลายสถิติ High Score!">
 <meta property="og:image" content="https://emailtofolder.com/favicon.png">
 
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Prompt:wght@300;400;500;600;700&family=Press+Start+2P&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Prompt:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Press+Start+2P&display=swap">
 
 <style>
 :root{--bg:#07080d;--bg2:#0f1018;--ink:#ffffff;--mute:#8e8e98;--line:rgba(255,255,255,.1);--card:rgba(18,20,30,.75);--brand:#0a84ff;--teal:#30d5c8;--vio:#8a5cff;
@@ -30,7 +30,7 @@ html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px)
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Prompt,system-ui,sans-serif;line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 html[lang=th] body{font-family:Prompt,Inter,system-ui,sans-serif}
-html[lang=th] .en,html[lang=en] .th{display:none}
+html[lang=th] .en,html[lang=th] .ko,html[lang=en] .th,html[lang=en] .ko,html[lang=ko] .th,html[lang=ko] .en{display:none}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
 .pixel{font-family:'Press Start 2P', monospace, monospace;letter-spacing:1px}
@@ -51,7 +51,7 @@ a{color:inherit;text-decoration:none}
 .r{display:flex;gap:8px;align-items:center}
 .lang{display:flex;background:rgba(255,255,255,.08);border-radius:999px;padding:2px}
 .lang button{border:0;background:none;color:var(--mute);font-weight:600;font-size:12px;font-family:inherit;padding:5px 11px;border-radius:999px;cursor:pointer;transition:.3s}
-html[lang=th] [data-l=th],html[lang=en] [data-l=en]{background:#fff;color:#0b0c13}
+html[lang=th] [data-l=th],html[lang=en] [data-l=en],html[lang=ko] [data-l=ko]{background:#fff;color:#0b0c13}
 .btn{position:relative;overflow:hidden;display:inline-block;background:var(--brand);color:#fff;padding:12px 24px;border-radius:999px;font-weight:600;font-size:14px;transition:transform .3s,box-shadow .3s}
 .btn:hover{transform:scale(1.04);box-shadow:0 8px 30px rgba(10,132,255,.45)}
 .btn.sm{padding:8px 16px;font-size:12.5px}
@@ -116,7 +116,8 @@ html[lang=en] .nav{font-family:'Inter','Prompt',system-ui,-apple-system,sans-ser
 .nav .r{display:flex;gap:8px;align-items:center;flex-shrink:0}
 .nav .lang{display:flex;background:#f5f5f7;border-radius:999px;padding:2px}
 .nav .lang button{border:0;background:none;color:#6e6e73;font-weight:600;font-size:12px;font-family:inherit;padding:5px 11px;border-radius:999px;cursor:pointer;transition:.3s;line-height:1.4}
-html[lang=th] .nav [data-l=th],html[lang=en] .nav [data-l=en]{background:#1d1d1f;color:#ffffff}
+html[lang=th] .nav [data-l=th],html[lang=en] .nav [data-l=en],html[lang=ko] .nav [data-l=ko]{background:#1d1d1f;color:#ffffff}
+html[lang=ko] body,html[lang=ko] button,html[lang=ko] input,html[lang=ko] select,html[lang=ko] textarea,html[lang=ko] .nav{font-family:'Noto Sans KR','Inter','Prompt',system-ui,-apple-system,sans-serif}
 .nav .btn.sm{position:relative;overflow:hidden;display:inline-block;color:#fff;padding:9px 18px;border-radius:999px;font-weight:600;font-size:13px;line-height:1.4;text-decoration:none;white-space:nowrap;transition:transform .3s,box-shadow .3s}
 .nav .btn.sm:hover{transform:scale(1.04);box-shadow:0 10px 34px rgba(10,132,255,.45)}
 @media(max-width:1120px){.nav .links{gap:9px;font-size:12px}}
@@ -129,8 +130,8 @@ html[lang=th] .nav [data-l=th],html[lang=en] .nav [data-l=en]{background:#1d1d1f
   <!-- Navigation Bar -->
   <div class="nav">
 <a href="index.html#top" class="logo"><img src="favicon.svg" class="logo-mark" alt="Email to Folder Logo" width="28" height="28"><span class="logo-txt">emailtofolder<span class="logo-tld">.com</span></span></a>
-<div class="links"><a href="index.html#features"><span class="th">จุดเด่น</span><span class="en">Features</span></a><a href="index.html#how"><span class="th">วิธีทำงาน</span><span class="en">How it works</span></a><a href="status.html"><span class="th">สถานะอีเมล</span><span class="en">Status</span></a><a href="extension.html"><span class="th">ส่วนขยาย Chrome</span><span class="en">Chrome Plugin</span></a><a href="infographic.html"><span class="th">อินโฟกราฟิก</span><span class="en">Infographic</span></a><a href="articles/"><span class="th">บทความ</span><span class="en">Articles</span></a><a href="game.html" class="active"><span class="th">มินิเกม</span><span class="en">Mini Game</span></a><a href="index.html#download"><span class="th">ดาวน์โหลด</span><span class="en">Download</span></a><a href="index.html#contact"><span class="th">ติดต่อ</span><span class="en">Contact</span></a></div>
-<div class="r"><div class="lang"><button data-l="th">TH</button><button data-l="en">EN</button></div><a class="btn sm" href="index.html#download" style="background:linear-gradient(135deg,var(--brand),var(--vio))"><span class="th">ดาวน์โหลดฟรี</span><span class="en">Free Download</span></a></div>
+<div class="links"><a href="index.html#features"><span class="th">จุดเด่น</span><span class="en">Features</span><span class="ko">주요 기능</span></a><a href="index.html#how"><span class="th">วิธีทำงาน</span><span class="en">How it works</span><span class="ko">작동 방식</span></a><a href="status.html"><span class="th">สถานะอีเมล</span><span class="en">Status</span><span class="ko">서버 상태</span></a><a href="extension.html"><span class="th">ส่วนขยาย Chrome</span><span class="en">Chrome Plugin</span><span class="ko">Chrome 확장 프로그램</span></a><a href="infographic.html"><span class="th">อินโฟกราฟิก</span><span class="en">Infographic</span><span class="ko">인포그래픽</span></a><a href="articles/"><span class="th">บทความ</span><span class="en">Articles</span><span class="ko">기술 문서</span></a><a href="game.html" class="active"><span class="th">มินิเกม</span><span class="en">Mini Game</span><span class="ko">미니게임</span></a><a href="index.html#download"><span class="th">ดาวน์โหลด</span><span class="en">Download</span><span class="ko">다운로드</span></a><a href="index.html#contact"><span class="th">ติดต่อ</span><span class="en">Contact</span><span class="ko">문의하기</span></a></div>
+<div class="r"><div class="lang"><button data-l="th">TH</button><button data-l="en">EN</button><button data-l="ko">KO</button></div><a class="btn sm" href="index.html#download" style="background:linear-gradient(135deg,var(--brand),var(--vio))"><span class="th">ดาวน์โหลดฟรี</span><span class="en">Free Download</span><span class="ko">무료 다운로드</span></a></div>
 </div>
 
   <!-- Game Section -->
@@ -138,15 +139,15 @@ html[lang=th] .nav [data-l=th],html[lang=en] .nav [data-l=en]{background:#1d1d1f
     <!-- Mascot Hero Intro -->
     <div style="text-align:center; max-width:760px; margin:0 auto 28px; padding:0 16px;">
       <div style="background:rgba(48,213,200,.14); color:var(--teal); border:1px solid rgba(48,213,200,.3); padding:5px 14px; font-size:11px; font-weight:700; border-radius:999px; display:inline-flex; align-items:center; gap:6px; margin-bottom:12px;">
-        <span class="th">OFFICIAL MASCOT & CYBER GUARDIAN</span><span class="en">OFFICIAL MASCOT & CYBER GUARDIAN</span>
+        <span class="th">OFFICIAL MASCOT & CYBER GUARDIAN</span><span class="en">OFFICIAL MASCOT & CYBER GUARDIAN</span><span class="ko">공식 마스코트 & 사이버 가디언</span>
       </div>
       <h1 style="font-size:clamp(26px,4.5vw,42px); font-weight:800; line-height:1.2; margin:0 0 10px; color:#fff;">
         <span class="th">ภารกิจส่งเอกสารไซเบอร์ของ <span class="grad">EmailMan</span></span>
-        <span class="en">The Cyber Mission of <span class="grad">EmailMan</span></span>
+        <span class="en">The Cyber Mission of <span class="grad">EmailMan</span></span><span class="ko"><span class="grad">EmailMan</span>의 사이버 문서 배달 미션</span>
       </h1>
       <p style="margin:0 auto; font-size:14px; color:#a1a1aa; max-width:620px; line-height:1.6;">
         <span class="th">สวมบทบาทเป็นมาสคอตของเรา บินฝ่าด่าน Mail Server ข้ามไฟร์วอลล์ สกัดไฟล์ Invoice PDF และส่งตรงถึงโฟลเดอร์เครื่อง Client อย่างปลอดภัย!</span>
-        <span class="en">Take control of our official mascot EmailMan, dodge Spam and Trojan Viruses, deliver clean PDF invoices, and achieve Zero-Inbox status!</span>
+        <span class="en">Take control of our official mascot EmailMan, dodge Spam and Trojan Viruses, deliver clean PDF invoices, and achieve Zero-Inbox status!</span><span class="ko">공식 마스코트 EmailMan을 조종해 스팸과 트로이 목마 바이러스를 피하고, PDF 청구서를 안전하게 배달하여 Zero-Inbox를 달성하세요!</span>
       </p>
     </div>
 
@@ -158,9 +159,9 @@ html[lang=th] .nav [data-l=th],html[lang=en] .nav [data-l=en]{background:#1d1d1f
           <span style="font-size:10px;color:var(--brand);">v1.0</span>
         </div>
         <div class="cabinet-controls">
-          <button class="c-btn active" id="btnSound" onclick="toggleAudio()" title="เปิด/ปิดเสียง"><span class="th">เสียง</span><span class="en">Sound</span></button>
+          <button class="c-btn active" id="btnSound" onclick="toggleAudio()" title="เปิด/ปิดเสียง"><span class="th">เสียง</span><span class="en">Sound</span><span class="ko">사운드</span></button>
           <button class="c-btn active" id="btnCrt" onclick="toggleCrt()" title="เปิด/ปิดเส้นสแกน CRT">CRT</button>
-          <button class="c-btn" onclick="toggleFullscreen()" title="ขยายเต็มจอ"><span class="th">เต็มจอ</span><span class="en">Full</span></button>
+          <button class="c-btn" onclick="toggleFullscreen()" title="ขยายเต็มจอ"><span class="th">เต็มจอ</span><span class="en">Full</span><span class="ko">전체화면</span></button>
         </div>
       </div>
 
@@ -175,7 +176,7 @@ html[lang=th] .nav [data-l=th],html[lang=en] .nav [data-l=en]{background:#1d1d1f
         <div class="m-row">
           <div style="font-size:12px;color:var(--mute)">
             <span class="th">แตะจอหรือกดปุ่มเพื่อบิน</span>
-            <span class="en">Tap anywhere to thrust!</span>
+            <span class="en">Tap anywhere to thrust!</span><span class="ko">화면을 탭하여 상승 추진!</span>
           </div>
           <button class="m-btn" id="mJumpBtn">
             <span>BOOST UP</span>
@@ -189,7 +190,7 @@ html[lang=th] .nav [data-l=th],html[lang=en] .nav [data-l=en]{background:#1d1d1f
       <div style="display:flex;justify-content:space-between;align-items:center;">
         <h3 style="margin:0;font-size:16px;">
           <span class="th">วิธีเล่นและภารกิจของ EmailMan</span>
-          <span class="en">How to Play & Mission Briefing</span>
+          <span class="en">How to Play & Mission Briefing</span><span class="ko">게임 방법 & 미션 브리핑</span>
         </h3>
         <span style="font-size:12px;color:var(--teal)">Desktop: [Space] / [W] / [Up] / Click | Mobile: Tap</span>
       </div>
@@ -198,36 +199,36 @@ html[lang=th] .nav [data-l=th],html[lang=en] .nav [data-l=en]{background:#1d1d1f
         <div class="guide-item">
           <div class="g-icon" style="font-size:11px;font-weight:800;color:var(--brand);font-family:monospace">MAIL</div>
           <div class="g-text">
-            <h4><span class="th">คุณคือ EmailMan</span><span class="en">You are EmailMan</span></h4>
-            <p><span class="th">ซองจดหมายติดปีกไอพ่น บินขนส่งเอกสารจาก Mail Server ไปยังโฟลเดอร์เครื่อง Client</span><span class="en">Fly your packet courier through network nodes to reach client storage safely.</span></p>
+            <h4><span class="th">คุณคือ EmailMan</span><span class="en">You are EmailMan</span><span class="ko">당신은 EmailMan입니다</span></h4>
+            <p><span class="th">ซองจดหมายติดปีกไอพ่น บินขนส่งเอกสารจาก Mail Server ไปยังโฟลเดอร์เครื่อง Client</span><span class="en">Fly your packet courier through network nodes to reach client storage safely.</span><span class="ko">패킷 쿠리어를 조종하여 네트워크 노드를 통과하고 클라이언트 스토리지까지 안전하게 도달하세요.</span></p>
           </div>
         </div>
         <div class="guide-item">
           <div class="g-icon" style="font-size:11px;font-weight:800;color:#ef4444;font-family:monospace">WARN</div>
           <div class="g-text">
-            <h4><span class="th">หลบหลีกอุปสรรค</span><span class="en">Dodge Hazards</span></h4>
-            <p><span class="th">หลบ Spam Bot (แดง), Trojan Virus (เขียวหนาม), Phishing Hook และ Firewall Laser</span><span class="en">Evade Spam Bots, Trojan Viruses, Phishing Hooks, and Firewall Laser Grids.</span></p>
+            <h4><span class="th">หลบหลีกอุปสรรค</span><span class="en">Dodge Hazards</span><span class="ko">사이버 위협 회피</span></h4>
+            <p><span class="th">หลบ Spam Bot (แดง), Trojan Virus (เขียวหนาม), Phishing Hook และ Firewall Laser</span><span class="en">Evade Spam Bots, Trojan Viruses, Phishing Hooks, and Firewall Laser Grids.</span><span class="ko">스팸 봇, 트로이 목마 바이러스, 피싱 갈고리, 방화벽 레이저 그리드를 피하세요.</span></p>
           </div>
         </div>
         <div class="guide-item">
           <div class="g-icon" style="font-size:11px;font-weight:800;color:var(--teal);font-family:monospace">DOCS</div>
           <div class="g-text">
-            <h4><span class="th">เก็บเอกสาร & คอมโบ</span><span class="en">Collect Invoices</span></h4>
-            <p><span class="th">เก็บไฟล์ PDF/Excel เพิ่มคะแนน และสะสม Combo จากการบินเฉียด (Near Miss)</span><span class="en">Collect PDF/Excel invoices for score streaks and execute near-miss maneuvers!</span></p>
+            <h4><span class="th">เก็บเอกสาร & คอมโบ</span><span class="en">Collect Invoices</span><span class="ko">청구서 문서 수집</span></h4>
+            <p><span class="th">เก็บไฟล์ PDF/Excel เพิ่มคะแนน และสะสม Combo จากการบินเฉียด (Near Miss)</span><span class="en">Collect PDF/Excel invoices for score streaks and execute near-miss maneuvers!</span><span class="ko">PDF/Excel 청구서를 연속으로 수집하여 콤보 점수를 획득하고 아슬아슬한 회피 보너스를 노리세요!</span></p>
           </div>
         </div>
         <div class="guide-item">
           <div class="g-icon" style="font-size:11px;font-weight:800;color:var(--vio);font-family:monospace">TLS</div>
           <div class="g-text">
-            <h4><span class="th">เกราะ TLS & เทอร์โบ</span><span class="en">Power-ups</span></h4>
-            <p><span class="th">เก็บเกราะ TLS Shield ป้องกันชน หรือ IMAP Boost บินพุ่งทะลวงทุกสิ่ง!</span><span class="en">Acquire TLS Shields for temporary invincibility and IMAP Turbo Boost.</span></p>
+            <h4><span class="th">เกราะ TLS & เทอร์โบ</span><span class="en">Power-ups</span><span class="ko">파워업 아이템</span></h4>
+            <p><span class="th">เก็บเกราะ TLS Shield ป้องกันชน หรือ IMAP Boost บินพุ่งทะลวงทุกสิ่ง!</span><span class="en">Acquire TLS Shields for temporary invincibility and IMAP Turbo Boost.</span><span class="ko">TLS 보안 실드를 획득하여 일시적 무적 상태와 IMAP 터보 부스트를 발동하세요.</span></p>
           </div>
         </div>
       </div>
     </div>
   </main>
 
-  <div class="gh"><a href="https://github.com" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="th">เว็บไซต์นี้โฮสต์ด้วย GitHub</span><span class="en">This website is hosted on GitHub</span></a></div>
+  <div class="gh"><a href="https://github.com" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="th">เว็บไซต์นี้โฮสต์ด้วย GitHub</span><span class="en">This website is hosted on GitHub</span><span class="ko">이 웹사이트는 GitHub에서 호스팅됩니다</span></a></div>
   <footer class="dk"><div class="wrap"><div>© 2026 Email to Folder Dev Team · emailtofolder.com</div><div>Bangkok, Thailand · 094-562-0859</div></div></footer>
 
   <!-- Web Audio Synthesizer & Game Engine Script -->
@@ -1097,7 +1098,7 @@ html[lang=th] .nav [data-l=th],html[lang=en] .nav [data-l=en]{background:#1d1d1f
        ========================================================= */
     (function(){
       var h=document.documentElement,l="th";
-      try{var s=localStorage.getItem("lang");if(s==="th"||s==="en")l=s}catch(e){}
+      try{var s=localStorage.getItem("lang");if(s==="th"||s==="en"||s==="ko")l=s}catch(e){}
       function set(x){h.lang=x;try{localStorage.setItem("lang",x)}catch(e){}}
       set(l);
       document.querySelectorAll(".lang button").forEach(function(b){b.onclick=function(){set(b.dataset.l)}});

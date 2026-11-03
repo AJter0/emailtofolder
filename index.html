@@ -99,7 +99,7 @@
 }
 </script>
 
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Prompt:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Prompt:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap">
 <style>
 :root{--bg:#ffffff;--bg2:#f5f5f7;--ink:#1d1d1f;--mute:#6e6e73;--line:rgba(0,0,0,.1);--card:rgba(255,255,255,.7);--brand:#0a84ff;--teal:#30d5c8;--vio:#8a5cff;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -110,7 +110,7 @@ html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px)
 body,button,input,select,textarea{margin:0;font-family:'Prompt','Inter',system-ui,-apple-system,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
 html[lang=en] body,html[lang=en] button,html[lang=en] input,html[lang=en] select,html[lang=en] textarea{font-family:'Inter','Prompt',system-ui,-apple-system,sans-serif}
 body{background:var(--bg);color:var(--ink);overflow-x:hidden}
-html[lang=th] .en,html[lang=en] .th{display:none}
+html[lang=th] .en,html[lang=th] .ko,html[lang=en] .th,html[lang=en] .ko,html[lang=ko] .th,html[lang=ko] .en{display:none}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
 .grad{background:linear-gradient(100deg,var(--brand),var(--teal) 50%,var(--vio));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite}
@@ -127,7 +127,7 @@ a{color:inherit;text-decoration:none}
 .r{display:flex;gap:8px;align-items:center;flex-shrink:0}
 .lang{display:flex;background:var(--bg2);border-radius:999px;padding:2px}
 .lang button{border:0;background:none;color:var(--mute);font-weight:600;font-size:12px;font-family:inherit;padding:5px 11px;border-radius:999px;cursor:pointer;transition:.3s;line-height:1.4}
-html[lang=th] [data-l=th],html[lang=en] [data-l=en]{background:var(--ink);color:var(--bg)}
+html[lang=th] [data-l=th],html[lang=en] [data-l=en],html[lang=ko] [data-l=ko]{background:var(--ink);color:var(--bg)}
 .btn{position:relative;overflow:hidden;display:inline-block;background:var(--brand);color:#fff;padding:14px 28px;border-radius:999px;font-weight:600;font-size:16px;transition:transform .3s,box-shadow .3s}
 .btn:hover{transform:scale(1.05);box-shadow:0 10px 40px rgba(10,132,255,.5)}
 .btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);animation:shim 3.5s infinite}
@@ -378,21 +378,21 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 <div id="bar"></div><div class="cg" id="cg"></div>
 <div class="nav">
 <a href="#top" class="logo"><img src="favicon.svg" class="logo-mark" alt="Email to Folder Logo" width="28" height="28"><span class="logo-txt">emailtofolder<span class="logo-tld">.com</span></span></a>
-<div class="links"><a href="#features"><span class="th">จุดเด่น</span><span class="en">Features</span></a><a href="#how"><span class="th">วิธีทำงาน</span><span class="en">How it works</span></a><a href="status.html"><span class="th">สถานะอีเมล</span><span class="en">Status</span></a><a href="extension.html"><span class="th">ส่วนขยาย Chrome</span><span class="en">Chrome Plugin</span></a><a href="infographic.html"><span class="th">อินโฟกราฟิก</span><span class="en">Infographic</span></a><a href="articles/"><span class="th">บทความ</span><span class="en">Articles</span></a><a href="game.html"><span class="th">มินิเกม</span><span class="en">Mini Game</span></a><a href="#download"><span class="th">ดาวน์โหลด</span><span class="en">Download</span></a><a href="#contact"><span class="th">ติดต่อ</span><span class="en">Contact</span></a></div>
-<div class="r"><div class="lang"><button data-l="th">TH</button><button data-l="en">EN</button></div><a class="btn sm" href="#download" style="background:linear-gradient(135deg,var(--brand),var(--vio))"><span class="th">ดาวน์โหลดฟรี</span><span class="en">Free Download</span></a></div>
+<div class="links"><a href="#features"><span class="th">จุดเด่น</span><span class="en">Features</span><span class="ko">주요 기능</span></a><a href="#how"><span class="th">วิธีทำงาน</span><span class="en">How it works</span><span class="ko">작동 방식</span></a><a href="status.html"><span class="th">สถานะอีเมล</span><span class="en">Status</span><span class="ko">서버 상태</span></a><a href="extension.html"><span class="th">ส่วนขยาย Chrome</span><span class="en">Chrome Plugin</span><span class="ko">Chrome 확장 프로그램</span></a><a href="infographic.html"><span class="th">อินโฟกราฟิก</span><span class="en">Infographic</span><span class="ko">인포그래픽</span></a><a href="articles/"><span class="th">บทความ</span><span class="en">Articles</span><span class="ko">기술 문서</span></a><a href="game.html"><span class="th">มินิเกม</span><span class="en">Mini Game</span><span class="ko">미니게임</span></a><a href="#download"><span class="th">ดาวน์โหลด</span><span class="en">Download</span><span class="ko">다운로드</span></a><a href="#contact"><span class="th">ติดต่อ</span><span class="en">Contact</span><span class="ko">문의하기</span></a></div>
+<div class="r"><div class="lang"><button data-l="th">TH</button><button data-l="en">EN</button><button data-l="ko">KO</button></div><a class="btn sm" href="#download" style="background:linear-gradient(135deg,var(--brand),var(--vio))"><span class="th">ดาวน์โหลดฟรี</span><span class="en">Free Download</span><span class="ko">무료 다운로드</span></a></div>
 </div>
 
 <main id="top">
 <div class="hero dk">
 <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
 <div class="wrap">
-<span class="pill rv"><span class="th">Enterprise Email Archiving Solution</span><span class="en">Enterprise Email Archiving Solution</span></span>
-<h1 class="rv d1"><span class="th">จัดเก็บอีเมลลงโฟลเดอร์<br>ให้เอง <span class="grad">แบบอัตโนมัติ</span></span><span class="en">Every email.<br>Right <span class="grad">Folder</span>. Automatically.</span></h1>
-<p class="lead rv d2"><span class="th">ซอฟต์แวร์สำหรับองค์กร บันทึกอีเมลและไฟล์แนบลงโฟลเดอร์ตามกฎที่คุณกำหนด ค้นหาง่าย ตรวจสอบย้อนหลังได้ พร้อมทีมงานปรับแต่งและดูแลให้เป็นรายกรณี</span><span class="en">Software and solutions that turn scattered emails into an organized, searchable, auditable archive — supported case by case.</span></p>
-<div class="cta rv d3"><a class="btn" href="downloads/EmailToFolder-Setup.exe" download><span class="th">ดาวน์โหลดทดลองใช้ฟรี (.exe)</span><span class="en">Download Free Trial (.exe)</span></a><a class="btn ghost" href="#contact"><span class="th">ขอราคา Enterprise</span><span class="en">Enterprise Quote</span></a></div>
+<span class="pill rv"><span class="th">Enterprise Email Archiving Solution</span><span class="en">Enterprise Email Archiving Solution</span><span class="ko">기업용 이메일 자동 아카이빙 솔루션</span></span>
+<h1 class="rv d1"><span class="th">จัดเก็บอีเมลลงโฟลเดอร์<br>ให้เอง <span class="grad">แบบอัตโนมัติ</span></span><span class="en">Every email.<br>Right <span class="grad">Folder</span>. Automatically.</span><span class="ko">모든 이메일을 알맞은 <span class="grad">폴더</span>로 자동 정리.</span></h1>
+<p class="lead rv d2"><span class="th">ซอฟต์แวร์สำหรับองค์กร บันทึกอีเมลและไฟล์แนบลงโฟลเดอร์ตามกฎที่คุณกำหนด ค้นหาง่าย ตรวจสอบย้อนหลังได้ พร้อมทีมงานปรับแต่งและดูแลให้เป็นรายกรณี</span><span class="en">Software and solutions that turn scattered emails into an organized, searchable, auditable archive — supported case by case.</span><span class="ko">흩어져 있는 이메일과 첨부파일을 체계적이고 검색 및 감사가 가능한 아카이브로 자동 변환하는 기업용 소프트웨어 — 맞춤형 구축 지원.</span></p>
+<div class="cta rv d3"><a class="btn" href="downloads/EmailToFolder-Setup.exe" download><span class="th">ดาวน์โหลดทดลองใช้ฟรี (.exe)</span><span class="en">Download Free Trial (.exe)</span><span class="ko">무료 체험판 다운로드 (.exe)</span></a><a class="btn ghost" href="#contact"><span class="th">ขอราคา Enterprise</span><span class="en">Enterprise Quote</span><span class="ko">기업용 견적 문의</span></a></div>
 <div style="margin-top:16px; font-size:13px; color:var(--mute);" class="rv d3">
   <span class="th"><strong>ทดลองใช้ฟรี 100 ฉบับ/เดือน</strong> (ระบบรีเซ็ตโควตาใหม่ให้อัตโนมัติทุกวันที่ 1 ของเดือน) · รองรับ Windows 10/11</span>
-  <span class="en"><strong>Free 100 emails/month</strong> (auto-resets on the 1st of every month) · Windows 10/11</span>
+  <span class="en"><strong>Free 100 emails/month</strong> (auto-resets on the 1st of every month) · Windows 10/11</span><span class="ko"><strong>월 100통 무료 제공</strong> (매월 1일 자동 초기화) · Windows 10/11 지원</span>
 </div>
 
 <div class="stage rv d3">
@@ -400,17 +400,17 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 <div class="float"><div class="tilt" id="tilt"><div class="app">
 <div class="tb"><b></b><b></b><b></b><span>Email to Folder — Enterprise</span></div>
 <div class="bd">
-<div class="cl"><h6><span class="th">โฟลเดอร์ปลายทาง</span><span class="en">Target folders</span></h6>
+<div class="cl"><h6><span class="th">โฟลเดอร์ปลายทาง</span><span class="en">Target folders</span><span class="ko">대상 폴더</span></h6>
 <div class="fo a3">Projects / 2026-A</div><div class="fo a1">Finance / Invoices</div><div class="fo a2">Legal / Contracts</div><div class="fo a4">HR</div><div class="fo">Clients</div><div class="fo">Archive</div></div>
 <div class="cl"><h6>Inbox</h6>
 <div class="ml a1"><strong>Invoice #INV-2026-0418</strong><p>accounting@vendor.co.th</p><span class="chip">→ Finance / Invoices</span></div>
 <div class="ml a2"><strong>Contract Draft v3</strong><p>legal@partner.com</p><span class="chip">→ Legal / Contracts</span></div>
 <div class="ml a3"><strong>Site report – Week 41</strong><p>pm@projecta.co.th</p><span class="chip">→ Projects / 2026-A</span></div>
 <div class="ml a4"><strong>Meeting minutes</strong><p>hr@company.com</p><span class="chip">→ HR</span></div></div>
-<div class="cl"><h6><span class="th">กฎอัตโนมัติ</span><span class="en">Auto rules</span></h6>
+<div class="cl"><h6><span class="th">กฎอัตโนมัติ</span><span class="en">Auto rules</span><span class="ko">자동 규칙</span></h6>
 <div class="ru"><b>Subject contains "Invoice"</b>→ Finance/Invoices</div>
 <div class="ru"><b>From @projecta.co.th</b>→ 2026-A</div>
-<div class="ok"><span id="cnt">1,284</span> <span class="th">ฉบับที่บันทึกแล้ว</span><span class="en">emails saved</span></div></div>
+<div class="ok"><span id="cnt">1,284</span> <span class="th">ฉบับที่บันทึกแล้ว</span><span class="en">emails saved</span><span class="ko">저장된 이메일</span></div></div>
 </div></div></div></div>
 </div>
 </div></div>
@@ -418,41 +418,41 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 <div class="mq"><div><span>PDF</span><span>DOCX</span><span>XLSX</span><span>EML</span><span>Local Drive</span><span>Network Drive</span><span>Server</span><span>Project</span><span>Department</span><span>Client</span><span>PDF</span><span>DOCX</span><span>XLSX</span><span>EML</span><span>Local Drive</span><span>Network Drive</span><span>Server</span><span>Project</span><span>Department</span><span>Client</span></div></div>
 
 <section id="features"><div class="wrap">
-<div class="eb rv"><span class="th">จุดเด่น</span><span class="en">Features</span></div>
-<h2 class="rv d1"><span class="th">ทำให้เรื่องอีเมล<br><span class="grad">เป็นเรื่องง่าย</span></span><span class="en">Make email <span class="grad">effortless</span>.</span></h2>
-<p class="sub rv d2"><span class="th">ออกแบบมาเพื่อองค์กรที่ต้องการความเป็นระเบียบและทำงานร่วมกันเป็นทีม</span><span class="en">Designed for organizations that need order and smooth teamwork.</span></p>
+<div class="eb rv"><span class="th">จุดเด่น</span><span class="en">Features</span><span class="ko">주요 기능</span></div>
+<h2 class="rv d1"><span class="th">ทำให้เรื่องอีเมล<br><span class="grad">เป็นเรื่องง่าย</span></span><span class="en">Make email <span class="grad">effortless</span>.</span><span class="ko">이메일 관리를 <span class="grad">가장 쉽고 완벽하게</span>.</span></h2>
+<p class="sub rv d2"><span class="th">ออกแบบมาเพื่อองค์กรที่ต้องการความเป็นระเบียบและทำงานร่วมกันเป็นทีม</span><span class="en">Designed for organizations that need order and smooth teamwork.</span><span class="ko">체계적인 문서 정리와 원활한 팀 협업이 필요한 기업을 위해 설계되었습니다.</span></p>
 <div class="bento">
-<div class="bc x rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></div><h3><span class="th">บันทึกอัตโนมัติ ตั้งกฎครั้งเดียว</span><span class="en">Automatic saving. Set a rule once.</span></h3><p><span class="th">อีเมลและไฟล์แนบถูกจัดเก็บลงโฟลเดอร์ที่ถูกต้องทันที ไม่ต้องลากวางเอง</span><span class="en">Emails and attachments land in the right folder instantly — no more drag and drop.</span></p></div>
-<div class="bc rv d1"><div class="big grad">24/7</div><h3><span class="th">ทำงานต่อเนื่อง</span><span class="en">Always running</span></h3><p><span class="th">ระบบทำงานเบื้องหลังตลอดเวลา</span><span class="en">Works quietly in the background.</span></p></div>
-<div class="bc w rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div><h3><span class="th">ตามโครงสร้างองค์กร</span><span class="en">Fits your structure</span></h3><p><span class="th">จัดเก็บตามโปรเจกต์ แผนก หรือลูกค้า รองรับ Local, Network Drive และ Server</span><span class="en">File by project, department or client — local, network drive or server.</span></p></div>
-<div class="bc w rv d1"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div><h3><span class="th">ค้นหาและตรวจสอบย้อนหลัง</span><span class="en">Search and audit</span></h3><p><span class="th">ค้นหาอีเมลเก่าได้รวดเร็ว พร้อมบันทึกประวัติเพื่อการตรวจสอบ</span><span class="en">Find old emails fast, with a storage log for audits.</span></p></div>
-<div class="bc w rv"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><h3><span class="th">ปลอดภัย ควบคุมได้</span><span class="en">Secure and in control</span></h3><p><span class="th">กำหนดสิทธิ์การเข้าถึง และเก็บข้อมูลในระบบของคุณเอง</span><span class="en">Set permissions and keep data inside your own environment.</span></p></div>
-<div class="bc w rv d1"><div class="ic"><svg viewBox="0 0 24 24"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg></div><h3><span class="th">ปรับแต่งได้ตามต้องการ</span><span class="en">Fully customizable</span></h3><p><span class="th">ปรับกฎ รูปแบบชื่อไฟล์ และ Workflow ให้เข้ากับงานจริง</span><span class="en">Tune rules, file naming and workflows to your real work.</span></p></div>
+<div class="bc x rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></div><h3><span class="th">บันทึกอัตโนมัติ ตั้งกฎครั้งเดียว</span><span class="en">Automatic saving. Set a rule once.</span><span class="ko">한 번의 규칙 설정으로 완벽한 자동 저장.</span></h3><p><span class="th">อีเมลและไฟล์แนบถูกจัดเก็บลงโฟลเดอร์ที่ถูกต้องทันที ไม่ต้องลากวางเอง</span><span class="en">Emails and attachments land in the right folder instantly — no more drag and drop.</span><span class="ko">이메일과 첨부파일이 즉시 올바른 폴더에 저장됩니다 — 더 이상 마우스로 끌어다 놓을 필요가 없습니다.</span></p></div>
+<div class="bc rv d1"><div class="big grad">24/7</div><h3><span class="th">ทำงานต่อเนื่อง</span><span class="en">Always running</span><span class="ko">24시간 무중단 작동</span></h3><p><span class="th">ระบบทำงานเบื้องหลังตลอดเวลา</span><span class="en">Works quietly in the background.</span><span class="ko">백그라운드에서 조용하고 안정적으로 실행됩니다.</span></p></div>
+<div class="bc w rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div><h3><span class="th">ตามโครงสร้างองค์กร</span><span class="en">Fits your structure</span><span class="ko">기업 폴더 구조에 완벽 대응</span></h3><p><span class="th">จัดเก็บตามโปรเจกต์ แผนก หรือลูกค้า รองรับ Local, Network Drive และ Server</span><span class="en">File by project, department or client — local, network drive or server.</span><span class="ko">프로젝트, 부서, 고객사별로 로컬 드라이브, 네트워크 드라이브(SMB), NAS 서버에 자동 분류합니다.</span></p></div>
+<div class="bc w rv d1"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div><h3><span class="th">ค้นหาและตรวจสอบย้อนหลัง</span><span class="en">Search and audit</span><span class="ko">빠른 검색 및 감사(Audit) 로그</span></h3><p><span class="th">ค้นหาอีเมลเก่าได้รวดเร็ว พร้อมบันทึกประวัติเพื่อการตรวจสอบ</span><span class="en">Find old emails fast, with a storage log for audits.</span><span class="ko">과거 이메일을 빠르게 찾고 감사 추적을 위한 보관 기록을 남깁니다.</span></p></div>
+<div class="bc w rv"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><h3><span class="th">ปลอดภัย ควบคุมได้</span><span class="en">Secure and in control</span><span class="ko">완벽한 보안 및 데이터 통제</span></h3><p><span class="th">กำหนดสิทธิ์การเข้าถึง และเก็บข้อมูลในระบบของคุณเอง</span><span class="en">Set permissions and keep data inside your own environment.</span><span class="ko">접근 권한을 설정하고 모든 데이터를 사내(On-Premise) 환경에 안전하게 보관합니다.</span></p></div>
+<div class="bc w rv d1"><div class="ic"><svg viewBox="0 0 24 24"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg></div><h3><span class="th">ปรับแต่งได้ตามต้องการ</span><span class="en">Fully customizable</span><span class="ko">유연한 맞춤형 설정</span></h3><p><span class="th">ปรับกฎ รูปแบบชื่อไฟล์ และ Workflow ให้เข้ากับงานจริง</span><span class="en">Tune rules, file naming and workflows to your real work.</span><span class="ko">규칙, 파일 이름 지정 방식, 워크플로를 실제 업무에 맞게 조정할 수 있습니다.</span></p></div>
 </div></div></section>
 
 <section id="how" style="background:var(--bg2)"><div class="wrap" style="text-align:center">
-<div class="eb rv"><span class="th">วิธีทำงาน</span><span class="en">How it works</span></div>
-<h2 class="rv d1"><span class="th">เริ่มต้นใน <span class="grad">3 ขั้นตอน</span></span><span class="en">Up and running in <span class="grad">3 steps</span></span></h2>
-<p class="sub rv d2" style="margin:0 auto"><span class="th">ทีมของเราช่วยติดตั้งและตั้งค่าให้เหมาะกับองค์กรของคุณ</span><span class="en">Our team installs and configures it for your organization.</span></p>
+<div class="eb rv"><span class="th">วิธีทำงาน</span><span class="en">How it works</span><span class="ko">작동 방식</span></div>
+<h2 class="rv d1"><span class="th">เริ่มต้นใน <span class="grad">3 ขั้นตอน</span></span><span class="en">Up and running in <span class="grad">3 steps</span></span><span class="ko">단 <span class="grad">3단계</span>로 바로 시작하세요</span></h2>
+<p class="sub rv d2" style="margin:0 auto"><span class="th">ทีมของเราช่วยติดตั้งและตั้งค่าให้เหมาะกับองค์กรของคุณ</span><span class="en">Our team installs and configures it for your organization.</span><span class="ko">전문 엔지니어 팀이 귀사의 환경에 맞춰 설치 및 설정을 지원합니다.</span></p>
 <div class="steps rv" id="steps">
-<div class="st"><div class="nb">1</div><h3><span class="th">เชื่อมต่ออีเมล</span><span class="en">Connect your mailbox</span></h3><p><span class="th">เชื่อมกับระบบอีเมลที่องค์กรใช้อยู่</span><span class="en">Link the email system you already use.</span></p></div>
-<div class="st"><div class="nb">2</div><h3><span class="th">กำหนดกฎและโฟลเดอร์</span><span class="en">Define rules and folders</span></h3><p><span class="th">ระบุเงื่อนไขและปลายทางตามงานจริง</span><span class="en">Set conditions and destinations that match your workflow.</span></p></div>
-<div class="st"><div class="nb">3</div><h3><span class="th">ปล่อยให้ระบบทำงาน</span><span class="en">Let it run</span></h3><p><span class="th">อีเมลถูกบันทึกอัตโนมัติ คุณโฟกัสงานหลักได้เต็มที่</span><span class="en">Emails save themselves while you focus on real work.</span></p></div>
+<div class="st"><div class="nb">1</div><h3><span class="th">เชื่อมต่ออีเมล</span><span class="en">Connect your mailbox</span><span class="ko">이메일 계정 연결</span></h3><p><span class="th">เชื่อมกับระบบอีเมลที่องค์กรใช้อยู่</span><span class="en">Link the email system you already use.</span><span class="ko">현재 사용 중인 이메일 시스템(Outlook, Gmail, M365)을 연결합니다.</span></p></div>
+<div class="st"><div class="nb">2</div><h3><span class="th">กำหนดกฎและโฟลเดอร์</span><span class="en">Define rules and folders</span><span class="ko">규칙 및 대상 폴더 지정</span></h3><p><span class="th">ระบุเงื่อนไขและปลายทางตามงานจริง</span><span class="en">Set conditions and destinations that match your workflow.</span><span class="ko">업무 흐름에 맞는 분류 조건과 저장 폴더 경로를 설정합니다.</span></p></div>
+<div class="st"><div class="nb">3</div><h3><span class="th">ปล่อยให้ระบบทำงาน</span><span class="en">Let it run</span><span class="ko">자동 실행 시작</span></h3><p><span class="th">อีเมลถูกบันทึกอัตโนมัติ คุณโฟกัสงานหลักได้เต็มที่</span><span class="en">Emails save themselves while you focus on real work.</span><span class="ko">이메일은 자동으로 정리되고, 귀하는 핵심 업무에만 집중할 수 있습니다.</span></p></div>
 </div>
 <div style="margin-top:28px;" class="rv d3">
   <a class="btn ghost" href="infographic.html" style="font-size:13px; display:inline-flex; align-items:center; gap:8px;">
-    <span class="th">ดู Infographic อนิเมชันการทำงานแบบ Interactive</span><span class="en">View Interactive Workflow Infographic</span> <span>→</span>
+    <span class="th">ดู Infographic อนิเมชันการทำงานแบบ Interactive</span><span class="en">View Interactive Workflow Infographic</span><span class="ko">인터랙티브 워크플로 인포그래픽 보기</span> <span>→</span>
   </a>
 </div>
 </div></section>
 
 <section id="download" class="dk" style="background:var(--bg2); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
   <div class="wrap" style="text-align:center;">
-    <div class="eb rv"><span class="th">ดาวน์โหลดโปรแกรม</span><span class="en">Download Software</span></div>
-    <h2 class="rv d1"><span class="th">ทดลองใช้งานได้ฟรี<br><span class="grad">100 ฉบับต่อเดือน</span></span><span class="en">Try it for free.<br><span class="grad">100 emails/month</span></span></h2>
+    <div class="eb rv"><span class="th">ดาวน์โหลดโปรแกรม</span><span class="en">Download Software</span><span class="ko">소프트웨어 다운로드</span></div>
+    <h2 class="rv d1"><span class="th">ทดลองใช้งานได้ฟรี<br><span class="grad">100 ฉบับต่อเดือน</span></span><span class="en">Try it for free.<br><span class="grad">100 emails/month</span></span><span class="ko">무료로 체험해 보세요.<br><span class="grad">월 100통 무료</span></span></h2>
     <p class="sub rv d2" style="margin:0 auto 40px;">
       <span class="th">ติดตั้งไฟล์ Setup.exe แล้วเริ่มใช้งานได้ทันที รองรับ Outlook ในเครื่อง, Gmail และ IMAP โดยระบบจะรีเซ็ตโควตา 100 ฉบับให้ใหม่ทุกวันที่ 1 ของเดือนโดยอัตโนมัติ</span>
-      <span class="en">Install Setup.exe and start organizing in minutes. Supports local Outlook, Gmail, and IMAP. Free quota of 100 emails auto-resets on the 1st of each month.</span>
+      <span class="en">Install Setup.exe and start organizing in minutes. Supports local Outlook, Gmail, and IMAP. Free quota of 100 emails auto-resets on the 1st of each month.</span><span class="ko">Setup.exe를 설치하고 몇 분 만에 정리를 시작하세요. 로컬 Outlook, Gmail 및 IMAP을 지원하며 무료 100통 한도는 매월 1일 자동 초기화됩니다.</span>
     </p>
 
     <div class="bento" style="margin-top:0;">
@@ -462,21 +462,21 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
           <div class="chip" style="margin-top:0; font-size:12px; padding:4px 12px;">Free Trial Edition</div>
           <span style="font-size:12px; color:var(--teal); font-weight:600;">ฟรีตลอดไป (Free Forever)</span>
         </div>
-        <h3 style="font-size:32px; margin:16px 0 6px;">100 <span style="font-size:16px; font-weight:500; color:var(--mute);"><span class="th">ฉบับ/เดือน</span><span class="en">emails/month</span></span></h3>
+        <h3 style="font-size:32px; margin:16px 0 6px;">100 <span style="font-size:16px; font-weight:500; color:var(--mute);"><span class="th">ฉบับ/เดือน</span><span class="en">emails/month</span><span class="ko">통/월</span></span></h3>
         <p style="font-size:13px; color:var(--mute); margin-bottom:20px;">
           <span class="th">รีเซ็ตโควตาใหม่ทุกวันที่ 1 ของเดือนอัตโนมัติ ไม่ต้องกรอกบัตรเครดิต</span>
-          <span class="en">Auto-resets on the 1st of every month. No credit card required.</span>
+          <span class="en">Auto-resets on the 1st of every month. No credit card required.</span><span class="ko">매월 1일 자동 초기화되며 신용카드가 필요하지 않습니다.</span>
         </p>
         <ul style="list-style:none; padding:0; margin:0 0 24px; display:grid; gap:10px; font-size:13px; color:#e1e1e6;">
-          <li>• <span class="th">รองรับ <strong>Microsoft Outlook Classic (MAPI)</strong> ดึงอัตโนมัติไม่ต้องใช้รหัสผ่าน</span><span class="en">Supports <strong>Microsoft Outlook Classic (MAPI)</strong> — no password needed</span></li>
-          <li>• <span class="th">รองรับ Gmail, Google Workspace & Office 365 (IMAP)</span><span class="en">Supports Gmail, Google Workspace & Office 365 (IMAP)</span></li>
-          <li>• <span class="th">ตั้งกฎได้ทั้ง All Emails, Subject, Sender, To/CC, Body & Attachment</span><span class="en">Auto-routing by All Emails, Subject, Sender, To/CC, Body & Attachments</span></li>
-          <li>• <span class="th">บันทึกเป็น .msg / .eml พร้อมสกัดไฟล์แนบ & ส่งออก CSV Audit Log</span><span class="en">Saves .msg / .eml, extracts attachments & CSV Audit Export</span></li>
-          <li>• <span class="th">ปุ่ม Sync Now ซิงก์ทันที + จัดโฟลเดอร์ตามปี/เดือน หรือผู้ส่ง</span><span class="en">1-Click Sync Now + Year/Month or Sender folder hierarchy</span></li>
+          <li>• <span class="th">รองรับ <strong>Microsoft Outlook Classic (MAPI)</strong> ดึงอัตโนมัติไม่ต้องใช้รหัสผ่าน</span><span class="en">Supports <strong>Microsoft Outlook Classic (MAPI)</strong> — no password needed</span><span class="ko"><strong>Microsoft Outlook Classic (MAPI)</strong> 완벽 지원 — 비밀번호 입력 불필요</span></li>
+          <li>• <span class="th">รองรับ Gmail, Google Workspace & Office 365 (IMAP)</span><span class="en">Supports Gmail, Google Workspace & Office 365 (IMAP)</span><span class="ko">Gmail, Google Workspace 및 Office 365 (IMAP) 지원</span></li>
+          <li>• <span class="th">ตั้งกฎได้ทั้ง All Emails, Subject, Sender, To/CC, Body & Attachment</span><span class="en">Auto-routing by All Emails, Subject, Sender, To/CC, Body & Attachments</span><span class="ko">전체 메일, 제목, 발신자, 수신/참조, 본문, 첨부파일 조건별 자동 분류</span></li>
+          <li>• <span class="th">บันทึกเป็น .msg / .eml พร้อมสกัดไฟล์แนบ & ส่งออก CSV Audit Log</span><span class="en">Saves .msg / .eml, extracts attachments & CSV Audit Export</span><span class="ko">.msg / .eml 원본 저장, 첨부파일 자동 추출 및 CSV 감사 로그 내보내기</span></li>
+          <li>• <span class="th">ปุ่ม Sync Now ซิงก์ทันที + จัดโฟลเดอร์ตามปี/เดือน หรือผู้ส่ง</span><span class="en">1-Click Sync Now + Year/Month or Sender folder hierarchy</span><span class="ko">원클릭 즉시 동기화(Sync Now) + 연도/월 또는 발신자별 하위 폴더 자동 생성</span></li>
         </ul>
         <a class="btn" href="downloads/EmailToFolder-Setup.exe" download style="width:100%; text-align:center;">
           <span class="th">ดาวน์โหลด Setup.exe ฟรี (~82 MB)</span>
-          <span class="en">Download Setup.exe Free (~82 MB)</span>
+          <span class="en">Download Setup.exe Free (~82 MB)</span><span class="ko">Setup.exe 무료 다운로드 (~82 MB)</span>
         </a>
         <div style="font-size:11px; color:var(--mute); text-align:center; margin-top:8px;">
           Windows 10 / 11 (64-bit) · <strong style="color:var(--mint);">v1.3.0 (Run #4)</strong> · Updated 2026-10-25
@@ -489,25 +489,25 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
           <div class="chip" style="margin-top:0; font-size:12px; padding:4px 12px; background:rgba(138,92,255,.2); color:var(--vio);">Enterprise Edition</div>
           <span style="font-size:12px; color:var(--mute); font-weight:600;">Custom Deployment</span>
         </div>
-        <h3 style="font-size:32px; margin:16px 0 6px;"><span class="grad">Unlimited</span> <span style="font-size:16px; font-weight:500; color:var(--mute);"><span class="th">ไม่จำกัด</span><span class="en">Emails</span></span></h3>
+        <h3 style="font-size:32px; margin:16px 0 6px;"><span class="grad">Unlimited</span> <span style="font-size:16px; font-weight:500; color:var(--mute);"><span class="th">ไม่จำกัด</span><span class="en">Emails</span><span class="ko">무제한 이메일</span></span></h3>
         <p style="font-size:13px; color:var(--mute); margin-bottom:20px;">
           <span class="th">สำหรับแผนกและองค์กรที่ต้องการจัดเก็บอีเมลจำนวนมากแบบไม่มีขีดจำกัด</span>
-          <span class="en">For departments & enterprises requiring unlimited archival and compliance.</span>
+          <span class="en">For departments & enterprises requiring unlimited archival and compliance.</span><span class="ko">무제한 아카이빙과 컴플라이언스 준수가 필요한 부서 및 기업용 에디션.</span>
         </p>
         <ul style="list-style:none; padding:0; margin:0 0 24px; display:grid; gap:10px; font-size:13px; color:#e1e1e6;">
-          <li>• <span class="th"><strong>ไม่จำกัดจำนวนอีเมล</strong> (Unlimited Processing)</span><span class="en"><strong>Unlimited email archiving</strong></span></li>
-          <li>• <span class="th">รองรับ Network Drive, NAS และ Server ส่วนกลาง</span><span class="en">Centralized Network Drive, NAS & Server support</span></li>
-          <li>• <span class="th">ปรับแต่งรูปแบบการตั้งชื่อไฟล์และกฎเฉพาะองค์กร</span><span class="en">Custom naming conventions & ERP workflows</span></li>
-          <li>• <span class="th">ประวัติการจัดเก็บละเอียดสำหรับงาน Audit & Compliance</span><span class="en">Full audit trails & compliance logs</span></li>
-          <li>• <span class="th">ทีมงานติดตั้ง ดูแล และซัพพอร์ตโดยเฉพาะ</span><span class="en">Dedicated installation & technical support</span></li>
+          <li>• <span class="th"><strong>ไม่จำกัดจำนวนอีเมล</strong> (Unlimited Processing)</span><span class="en"><strong>Unlimited email archiving</strong></span><span class="ko"><strong>이메일 무제한 자동 보관</strong></span></li>
+          <li>• <span class="th">รองรับ Network Drive, NAS และ Server ส่วนกลาง</span><span class="en">Centralized Network Drive, NAS & Server support</span><span class="ko">중앙 네트워크 드라이브, NAS 및 파일 서버 완벽 지원</span></li>
+          <li>• <span class="th">ปรับแต่งรูปแบบการตั้งชื่อไฟล์และกฎเฉพาะองค์กร</span><span class="en">Custom naming conventions & ERP workflows</span><span class="ko">맞춤형 파일 명명 규칙 및 ERP 워크플로 연동</span></li>
+          <li>• <span class="th">ประวัติการจัดเก็บละเอียดสำหรับงาน Audit & Compliance</span><span class="en">Full audit trails & compliance logs</span><span class="ko">상세 감사 추적(Audit Trail) 및 규정 준수 로그</span></li>
+          <li>• <span class="th">ทีมงานติดตั้ง ดูแล และซัพพอร์ตโดยเฉพาะ</span><span class="en">Dedicated installation & technical support</span><span class="ko">전담 엔지니어 설치 및 기술 지원</span></li>
         </ul>
         <a class="btn ghost" href="#contact" style="width:100%; text-align:center; border:1px solid var(--line);">
           <span class="th">ติดต่อขอใบเสนอราคา / ปรึกษาทีมงาน</span>
-          <span class="en">Contact for Pricing & Demo</span>
+          <span class="en">Contact for Pricing & Demo</span><span class="ko">견적 및 데모 문의하기</span>
         </a>
         <div style="font-size:11px; color:var(--mute); text-align:center; margin-top:8px;">
           <span class="th">โทร 094-562-0859 หรืออีเมล teraphanmail@gmail.com</span>
-          <span class="en">Tel: 094-562-0859 · teraphanmail@gmail.com</span>
+          <span class="en">Tel: 094-562-0859 · teraphanmail@gmail.com</span><span class="ko">전화: 094-562-0859 · teraphanmail@gmail.com</span>
         </div>
       </div>
 
@@ -520,21 +520,21 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
           </div>
           <h3 style="font-size:24px; margin:0 0 8px; color:var(--ink);">
             <span class="th">Email to Folder for Chrome — ส่วนขยายสำหรับ Gmail &amp; Outlook Web</span>
-            <span class="en">Email to Folder for Chrome — Extension for Gmail &amp; Outlook Web</span>
+            <span class="en">Email to Folder for Chrome — Extension for Gmail &amp; Outlook Web</span><span class="ko">Chrome용 Email to Folder — Gmail 및 Outlook 웹 확장 프로그램</span>
           </h3>
           <p style="font-size:14px; color:var(--mute); margin:0;">
             <span class="th">ใช้ได้ทั้ง macOS, Windows, Linux และ ChromeOS · ซิงก์อีเมลเบื้องหลังตามกฎ Smart Rules + ปุ่ม <strong>Save to Folder</strong> บนหน้าเว็บ Gmail และ Outlook 365 บันทึกไฟล์ <code>.eml</code> พร้อมแยกไฟล์แนบลงโฟลเดอร์ย่อยอัตโนมัติ</span>
-            <span class="en">Works on macOS, Windows, Linux &amp; ChromeOS · Background auto-sync with Smart Rules + 1-click <strong>Save to Folder</strong> button inside Gmail &amp; Outlook Web. Saves <code>.eml</code> + attachments automatically.</span>
+            <span class="en">Works on macOS, Windows, Linux &amp; ChromeOS · Background auto-sync with Smart Rules + 1-click <strong>Save to Folder</strong> button inside Gmail &amp; Outlook Web. Saves <code>.eml</code> + attachments automatically.</span><span class="ko">macOS, Windows, Linux 및 ChromeOS 지원 · 스마트 규칙 기반 백그라운드 자동 동기화 + Gmail 및 Outlook 웹 화면 내 원클릭 <strong>Save to Folder</strong> 버튼 제공. <code>.eml</code> 및 첨부파일 자동 저장.</span>
           </p>
         </div>
         <div style="display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
           <a class="btn" href="downloads/EmailToFolder-Chrome-Extension.zip" download style="padding:12px 22px; font-size:14px;">
             <span class="th">ดาวน์โหลด Chrome Extension (.zip)</span>
-            <span class="en">Download Chrome Extension (.zip)</span>
+            <span class="en">Download Chrome Extension (.zip)</span><span class="ko">Chrome 확장 프로그램 다운로드 (.zip)</span>
           </a>
           <a class="btn ghost" href="extension.html" style="padding:12px 20px; font-size:14px; border:1px solid rgba(10,132,255,.3);">
             <span class="th">คู่มือติดตั้ง &amp; ตั้งค่า OAuth →</span>
-            <span class="en">Setup Guide &amp; Details →</span>
+            <span class="en">Setup Guide &amp; Details →</span><span class="ko">설치 가이드 및 OAuth 설정 →</span>
           </a>
         </div>
       </div>
@@ -544,18 +544,18 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     <div class="bento" style="margin-top:24px; text-align:left;">
       <div class="bc rv" style="min-height:0; padding:24px;">
         <div class="ic" style="margin-bottom:10px;"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
-        <h3 style="font-size:18px; margin:0 0 6px;"><span class="th">Outlook Classic (MAPI)</span><span class="en">Outlook Classic (MAPI)</span></h3>
-        <p style="font-size:13px;"><span class="th">ตรวจจับโปรไฟล์ Outlook Classic ในเครื่องอัตโนมัติ ไม่ต้องกรอกรหัสผ่าน ดึงอีเมลเป็นไฟล์ .msg และแยกไฟล์แนบทันที</span><span class="en">Auto-detects your local Outlook Classic profile with zero password configuration and exports .msg + attachments.</span></p>
+        <h3 style="font-size:18px; margin:0 0 6px;"><span class="th">Outlook Classic (MAPI)</span><span class="en">Outlook Classic (MAPI)</span><span class="ko">Outlook Classic (MAPI)</span></h3>
+        <p style="font-size:13px;"><span class="th">ตรวจจับโปรไฟล์ Outlook Classic ในเครื่องอัตโนมัติ ไม่ต้องกรอกรหัสผ่าน ดึงอีเมลเป็นไฟล์ .msg และแยกไฟล์แนบทันที</span><span class="en">Auto-detects your local Outlook Classic profile with zero password configuration and exports .msg + attachments.</span><span class="ko">비밀번호 설정 없이 로컬 Outlook Classic 프로필을 자동 감지하여 .msg 및 첨부파일을 즉시 내보냅니다.</span></p>
       </div>
       <div class="bc rv d1" style="min-height:0; padding:24px;">
         <div class="ic" style="margin-bottom:10px;"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
-        <h3 style="font-size:18px; margin:0 0 6px;"><span class="th">Gmail & Google Workspace</span><span class="en">Gmail & Workspace</span></h3>
-        <p style="font-size:13px;"><span class="th">เชื่อมต่อผ่าน IMAP Secure ด้วย App Password ซิงก์อีเมลเบื้องหลังแบบ Real-time IDLE ตลอด 24 ชั่วโมง</span><span class="en">Connects via IMAP with App Password for 24/7 real-time background archiving.</span></p>
+        <h3 style="font-size:18px; margin:0 0 6px;"><span class="th">Gmail & Google Workspace</span><span class="en">Gmail & Workspace</span><span class="ko">Gmail & Workspace</span></h3>
+        <p style="font-size:13px;"><span class="th">เชื่อมต่อผ่าน IMAP Secure ด้วย App Password ซิงก์อีเมลเบื้องหลังแบบ Real-time IDLE ตลอด 24 ชั่วโมง</span><span class="en">Connects via IMAP with App Password for 24/7 real-time background archiving.</span><span class="ko">앱 비밀번호 기반 보안 IMAP 연결로 24시간 실시간 백그라운드 아카이빙을 수행합니다.</span></p>
       </div>
       <div class="bc rv d2" style="min-height:0; padding:24px;">
         <div class="ic" style="margin-bottom:10px;"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg></div>
-        <h3 style="font-size:18px; margin:0 0 6px;"><span class="th">Office 365 & Mail Server</span><span class="en">Office 365 & Custom IMAP</span></h3>
-        <p style="font-size:13px;"><span class="th">รองรับเซิร์ฟเวอร์อีเมลบริษัททุกรูปแบบ จัดเก็บลงได้ทั้ง Local Folder, Network Share และ NAS</span><span class="en">Works with any corporate IMAP server and saves directly to Local Drives, Network Shares, or NAS.</span></p>
+        <h3 style="font-size:18px; margin:0 0 6px;"><span class="th">Office 365 & Mail Server</span><span class="en">Office 365 & Custom IMAP</span><span class="ko">Office 365 & 사내 IMAP 서버</span></h3>
+        <p style="font-size:13px;"><span class="th">รองรับเซิร์ฟเวอร์อีเมลบริษัททุกรูปแบบ จัดเก็บลงได้ทั้ง Local Folder, Network Share และ NAS</span><span class="en">Works with any corporate IMAP server and saves directly to Local Drives, Network Shares, or NAS.</span><span class="ko">모든 기업용 IMAP 서버와 호환되며 로컬 드라이브, 네트워크 공유 폴더 및 NAS에 직접 저장합니다.</span></p>
       </div>
     </div>
   </div>
@@ -570,24 +570,24 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         <div class="eb rv" style="display:inline-flex; align-items:center; gap:8px;">
           <span style="width:8px;height:8px;border-radius:50%;background:#10b981;box-shadow:0 0 8px #10b981;display:inline-block;"></span>
           <span class="th">Gmail &amp; Outlook Origin Server Telemetry</span>
-          <span class="en">Gmail &amp; Outlook Origin Server Telemetry</span>
+          <span class="en">Gmail &amp; Outlook Origin Server Telemetry</span><span class="ko">Gmail 및 Outlook 오리진 서버 실시간 텔레메트리</span>
         </div>
         <h2 class="rv d1" style="margin:8px 0 8px; font-size:clamp(28px,4.5vw,44px);">
           <span class="th">แผนที่สถานะเซิร์ฟเวอร์ต้นทาง <span class="grad">Gmail &amp; Outlook</span></span>
-          <span class="en">Global Origin Server Map: <span class="grad">Gmail &amp; Outlook</span></span>
+          <span class="en">Global Origin Server Map: <span class="grad">Gmail &amp; Outlook</span></span><span class="ko">글로벌 오리진 서버 맵: <span class="grad">Gmail &amp; Outlook</span></span>
         </h2>
         <p class="sub rv d2" style="margin:0; max-width:680px;">
           <span class="th">ติดตามสถานะ Up/Down และความเร็ว Ping (ms) ไปยัง Origin Server ของ Gmail และ Microsoft Outlook แยกตามภูมิภาคทั่วโลกแบบเรียลไทม์</span>
-          <span class="en">Real-time operational status and edge ping (ms) to Gmail and Microsoft Outlook Origin Data Centers across the world map.</span>
+          <span class="en">Real-time operational status and edge ping (ms) to Gmail and Microsoft Outlook Origin Data Centers across the world map.</span><span class="ko">전 세계 Gmail 및 Microsoft Outlook 오리진 데이터센터의 실시간 가동 상태(Up/Down)와 엣지 핑(ms) 속도를 확인하세요.</span>
         </p>
       </div>
       <div class="rv d2" style="display:flex; gap:10px; flex-wrap:wrap;">
         <button type="button" id="homeRecheckBtn" class="btn ghost" style="padding:11px 18px; font-size:13.5px; border:1px solid var(--line); cursor:pointer;">
-          <span class="th">สแกนแผนที่ใหม่</span><span class="en">Rescan Origins</span>
+          <span class="th">สแกนแผนที่ใหม่</span><span class="en">Rescan Origins</span><span class="ko">맵 다시 스캔</span>
         </button>
         <a class="btn" href="status.html" style="padding:11px 22px; font-size:13.5px;">
           <span class="th">เปิดแดชบอร์ดแผนที่โลกเต็มรูปแบบ (12 Origin Nodes) →</span>
-          <span class="en">Open Full 12-Origin World Map →</span>
+          <span class="en">Open Full 12-Origin World Map →</span><span class="ko">전체 12개 오리진 월드맵 열기 →</span>
         </a>
       </div>
     </div>
@@ -596,7 +596,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     <a href="status.html" style="display:block; background:radial-gradient(circle at 50% 35%,#101c35 0%,#080e1c 75%,#050811 100%); border:1px solid rgba(56,189,248,.22); border-radius:24px; padding:18px 20px; margin-bottom:18px; box-shadow:0 18px 45px rgba(5,10,25,.18); overflow:hidden;">
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:12px; color:#cbd5e1; font-size:12.5px;">
         <span style="font-weight:700; color:#f8fafc; letter-spacing:.02em;">GMAIL &amp; MICROSOFT OUTLOOK · GLOBAL ORIGIN SERVERS</span>
-        <span style="color:#38bdf8; font-weight:600;"><span class="th">คลิกที่แผนที่เพื่อเปิดแดชบอร์ดตรวจสอบครบ 12 โหนดและเช็ค MX โดเมน →</span><span class="en">Click map to inspect all 12 Origin Clusters &amp; Domain MX →</span></span>
+        <span style="color:#38bdf8; font-weight:600;"><span class="th">คลิกที่แผนที่เพื่อเปิดแดชบอร์ดตรวจสอบครบ 12 โหนดและเช็ค MX โดเมน →</span><span class="en">Click map to inspect all 12 Origin Clusters &amp; Domain MX →</span><span class="ko">맵을 클릭하여 12개 오리진 클러스터 및 도메인 MX 상세 확인 →</span></span>
       </div>
       <svg viewBox="0 0 1000 420" style="width:100%; height:auto; max-height:300px; display:block; border-radius:14px; background:rgba(4,9,20,.65); border:1px solid rgba(56,189,248,.12);">
         <defs>
@@ -650,9 +650,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 <section id="articles" style="background:var(--bg); border-top:1px solid var(--line);">
   <div class="wrap">
     <div style="text-align:center; max-width:720px; margin:0 auto 40px;">
-      <div class="eb rv"><span class="th">บทความ & คลังความรู้</span><span class="en">Knowledge Hub & Articles</span></div>
-      <h2 class="rv d1"><span class="th">เทคนิคและการจัดการ<br><span class="grad">อีเมลสำหรับองค์กร</span></span><span class="en">Email Management &<br><span class="grad">Security Guides</span></span></h2>
-      <p class="sub rv d2"><span class="th">รวมบทความเชิงลึกด้านความปลอดภัย (Security), PDPA Compliance, วิธีจัดระเบียบ Zero-Inbox และทริคประหยัดเวลาสำหรับฝ่ายบัญชีและการเงิน</span><span class="en">In-depth guides on email security, PDPA compliance, Zero-Inbox workflows, and productivity hacks for enterprise teams.</span></p>
+      <div class="eb rv"><span class="th">บทความ & คลังความรู้</span><span class="en">Knowledge Hub & Articles</span><span class="ko">지식 허브 & 기술 문서</span></div>
+      <h2 class="rv d1"><span class="th">เทคนิคและการจัดการ<br><span class="grad">อีเมลสำหรับองค์กร</span></span><span class="en">Email Management &<br><span class="grad">Security Guides</span></span><span class="ko">기업용 이메일 관리 및<br><span class="grad">보안 가이드</span></span></h2>
+      <p class="sub rv d2"><span class="th">รวมบทความเชิงลึกด้านความปลอดภัย (Security), PDPA Compliance, วิธีจัดระเบียบ Zero-Inbox และทริคประหยัดเวลาสำหรับฝ่ายบัญชีและการเงิน</span><span class="en">In-depth guides on email security, PDPA compliance, Zero-Inbox workflows, and productivity hacks for enterprise teams.</span><span class="ko">이메일 보안, 개인정보보호(PDPA) 규정 준수, Zero-Inbox 워크플로, 재무 및 IT 팀을 위한 업무 자동화 팁을 확인하세요.</span></p>
     </div>
 
     <div class="bento" style="margin-top:0;">
@@ -665,15 +665,15 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         <h3 style="font-size:20px; line-height:1.35; margin:0 0 10px;">
           <a href="articles/email-security-compliance-guide.html">
             <span class="th">ความปลอดภัยของอีเมลองค์กร: ทำไมจัดเก็บลง Local / Server จึงปลอดภัยกว่าคลาวด์ 100%</span>
-            <span class="en">Enterprise Email Security: Why Local/Server Archival Beats Pure Cloud</span>
+            <span class="en">Enterprise Email Security: Why Local/Server Archival Beats Pure Cloud</span><span class="ko">기업 이메일 보안: 로컬 및 사내 서버 보관이 순수 클라우드보다 안전한 이유</span>
           </a>
         </h3>
         <p style="font-size:14px; color:var(--mute); margin-bottom:16px;">
           <span class="th">เจาะลึกความเสี่ยง Phishing, Ransomware และ BEC พร้อมแนวทางจัดเก็บไฟล์แนบแยกในระบบปิดเพื่อสอดคล้องกับ PDPA</span>
-          <span class="en">Mitigate Phishing, Ransomware, and BEC risks by archiving attachments and clean records into secured on-premise storage.</span>
+          <span class="en">Mitigate Phishing, Ransomware, and BEC risks by archiving attachments and clean records into secured on-premise storage.</span><span class="ko">첨부파일과 원본 이메일을 안전한 사내 스토리지에 분리 보관하여 피싱, 랜섬웨어 및 BEC 사기 위험을 차단하세요.</span>
         </p>
         <a href="articles/email-security-compliance-guide.html" style="font-size:13px; font-weight:600; color:var(--brand);">
-          <span class="th">อ่านบทความฉบับเต็ม →</span><span class="en">Read Article →</span>
+          <span class="th">อ่านบทความฉบับเต็ม →</span><span class="en">Read Article →</span><span class="ko">문서 전문 읽기 →</span>
         </a>
       </div>
 
@@ -686,15 +686,15 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         <h3 style="font-size:20px; line-height:1.35; margin:0 0 10px;">
           <a href="articles/how-to-organize-outlook-zero-inbox.html">
             <span class="th">วิธีจัดระเบียบ Microsoft Outlook และ Gmail สู่ Zero-Inbox พร้อมสกัดไฟล์แนบอัตโนมัติ</span>
-            <span class="en">How to Achieve Zero-Inbox in Outlook & Gmail with Auto-File Extraction</span>
+            <span class="en">How to Achieve Zero-Inbox in Outlook & Gmail with Auto-File Extraction</span><span class="ko">첨부파일 자동 추출로 Outlook 및 Gmail에서 Zero-Inbox 달성하기</span>
           </a>
         </h3>
         <p style="font-size:14px; color:var(--mute); margin-bottom:16px;">
           <span class="th">บอกลาปัญหาไฟล์ .OST/.PST บวมจนเครื่องช้า ด้วยกลยุทธ์การจัดโครงสร้างโฟลเดอร์ตามปี/เดือน (YYYY/MM)</span>
-          <span class="en">Solve slow Outlook and bloated database files with structured Year/Month hierarchy and automatic rules.</span>
+          <span class="en">Solve slow Outlook and bloated database files with structured Year/Month hierarchy and automatic rules.</span><span class="ko">연도/월(YYYY/MM) 폴더 구조와 자동 규칙을 통해 느려진 Outlook과 비대해진 OST/PST 파일 문제를 해결하세요.</span>
         </p>
         <a href="articles/how-to-organize-outlook-zero-inbox.html" style="font-size:13px; font-weight:600; color:var(--brand);">
-          <span class="th">อ่านบทความฉบับเต็ม →</span><span class="en">Read Article →</span>
+          <span class="th">อ่านบทความฉบับเต็ม →</span><span class="en">Read Article →</span><span class="ko">문서 전문 읽기 →</span>
         </a>
       </div>
 
@@ -707,15 +707,15 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         <h3 style="font-size:20px; line-height:1.35; margin:0 0 10px;">
           <a href="articles/5-email-tricks-for-accounting-finance.html">
             <span class="th">5 ทริคเด็ดจัดการอีเมลสำหรับฝ่ายบัญชี การเงิน และจัดซื้อ: ประหยัดเวลาค้นหาเอกสาร 10+ ชม./สัปดาห์</span>
-            <span class="en">5 Email Productivity Tricks for Accounting & Finance Teams: Save 10+ Hours/Week</span>
+            <span class="en">5 Email Productivity Tricks for Accounting & Finance Teams: Save 10+ Hours/Week</span><span class="ko">회계 및 재무팀을 위한 5가지 이메일 자동화 팁: 주당 10시간 이상 절약</span>
           </a>
         </h3>
         <p style="font-size:14px; color:var(--mute); margin-bottom:16px;">
           <span class="th">เทคนิคตั้งชื่อไฟล์เอกสารอัตโนมัติ, การดึง Invoice PDF ไปรอจ่ายโดยไม่ต้องเปิดเมล, การเก็บไฟล์ .msg เป็นหลักฐานสรรพากร และการทำ Audit Trail สรุปเป็น CSV เข้า Excel</span>
-          <span class="en">Automatic invoice routing, legal .msg preservation for tax audits, Excel-ready CSV audit logging, and team-shared network folders.</span>
+          <span class="en">Automatic invoice routing, legal .msg preservation for tax audits, Excel-ready CSV audit logging, and team-shared network folders.</span><span class="ko">청구서 PDF 자동 분류, 세무 감사용 .msg 원본 보존, Excel용 CSV 감사 로그 및 팀 공유 NAS 폴더 활용법.</span>
         </p>
         <a href="articles/5-email-tricks-for-accounting-finance.html" style="font-size:13px; font-weight:600; color:var(--brand);">
-          <span class="th">อ่านบทความฉบับเต็ม →</span><span class="en">Read Article →</span>
+          <span class="th">อ่านบทความฉบับเต็ม →</span><span class="en">Read Article →</span><span class="ko">문서 전문 읽기 →</span>
         </a>
       </div>
     </div>
@@ -723,7 +723,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     <div style="text-align:center; margin-top:36px;" class="rv d3">
       <a class="btn ghost" href="articles/" style="font-size:14px; padding:10px 22px;">
         <span class="th">ดูบทความและคลังความรู้ทั้งหมด (View All Articles) →</span>
-        <span class="en">View All Knowledge Articles →</span>
+        <span class="en">View All Knowledge Articles →</span><span class="ko">모든 기술 문서 보기 →</span>
       </a>
     </div>
   </div>
@@ -735,15 +735,15 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     <!-- Section Header -->
     <div style="text-align:center; max-width:820px; margin:0 auto 50px;">
       <div class="badge rv" style="background:rgba(48,213,200,.14); color:var(--teal); border:1px solid rgba(48,213,200,.3); padding:6px 16px; font-size:12px; font-weight:700;">
-        <span class="th">OFFICIAL MASCOT & CYBER GUARDIAN</span><span class="en">OFFICIAL MASCOT & CYBER GUARDIAN</span>
+        <span class="th">OFFICIAL MASCOT & CYBER GUARDIAN</span><span class="en">OFFICIAL MASCOT & CYBER GUARDIAN</span><span class="ko">공식 마스코트 & 사이버 가디언</span>
       </div>
       <h2 class="rv d1" style="font-size:clamp(32px,5.5vw,56px); font-weight:800; line-height:1.2; margin:16px 0 18px; color:#fff;">
         <span class="th">พบกับ <span class="grad">EmailMan</span><br>ฮีโร่และมาสคอตประจำ Email to Folder</span>
-        <span class="en">Meet <span class="grad">EmailMan</span><br>The Cyber Courier & Official Mascot</span>
+        <span class="en">Meet <span class="grad">EmailMan</span><br>The Cyber Courier & Official Mascot</span><span class="ko"><span class="grad">EmailMan</span>을 소개합니다<br>사이버 쿠리어 & 공식 마스코트</span>
       </h2>
       <p class="sub rv d2" style="font-size:clamp(15px,2vw,18px); color:#a1a1aa; line-height:1.7; margin:0 auto;">
         <span class="th">เบื้องหลังการจัดเก็บและคัดแยกอีเมลนับล้านฉบับ คือ <strong>"EmailMan"</strong> ซองจดหมายไอพ่นควอนตัม ผู้ทำหน้าที่บินตรวจจับ Inbox ตลอด 24 ชม. ดึงไฟล์แนบ Invoice/PO แยกโฟลเดอร์แม่นยำ พร้อมฝ่าด่านไวรัส สแปม และภัยคุกคามไซเบอร์เพื่อนำเอกสารมาส่งให้คุณอย่างปลอดภัย 100%</span>
-        <span class="en">Behind the lightning-fast automation of Email to Folder is <strong>"EmailMan"</strong> — our quantum-boosted packet courier dedicated to monitoring inboxes 24/7, auto-extracting invoices into dedicated folders, and neutralizing cyber hazards on-premise.</span>
+        <span class="en">Behind the lightning-fast automation of Email to Folder is <strong>"EmailMan"</strong> — our quantum-boosted packet courier dedicated to monitoring inboxes 24/7, auto-extracting invoices into dedicated folders, and neutralizing cyber hazards on-premise.</span><span class="ko">Email to Folder의 초고속 자동화 이면에는 24시간 받은편지함을 감시하고, 청구서/발주서 첨부파일을 지정 폴더로 정확히 추출하며, 사이버 위협을 무력화하는 퀀텀 제트 쿠리어 <strong>"EmailMan"</strong>이 있습니다.</span>
       </p>
     </div>
 
@@ -755,7 +755,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         <div>
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:18px;">
             <span style="font-size:12px; font-weight:700; color:var(--teal); letter-spacing:1px; text-transform:uppercase;">
-              <span class="th">ข้อมูลประจำตัวมาสคอต</span><span class="en">Character Dossier</span>
+              <span class="th">ข้อมูลประจำตัวมาสคอต</span><span class="en">Character Dossier</span><span class="ko">마스코트 프로필</span>
             </span>
             <span style="background:rgba(10,132,255,.2); color:var(--brand); padding:3px 10px; border-radius:999px; font-size:11px; font-weight:700;">STATUS: ACTIVE 24/7</span>
           </div>
@@ -770,23 +770,23 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
           <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:24px;">
             <div style="background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08); border-radius:14px; padding:12px 14px;">
               <div style="font-size:11px; font-weight:800; color:var(--brand); letter-spacing:.05em; margin-bottom:4px;">IMAP IDLE</div>
-              <div style="font-size:12px; font-weight:700; color:#fff;"><span class="th">ไอพ่น IMAP IDLE</span><span class="en">IMAP Thrusters</span></div>
-              <div style="font-size:11px; color:#9ca3af;"><span class="th">ตรวจจับเมลใน 0.5 วินาที</span><span class="en">Push detect in 0.5s</span></div>
+              <div style="font-size:12px; font-weight:700; color:#fff;"><span class="th">ไอพ่น IMAP IDLE</span><span class="en">IMAP Thrusters</span><span class="ko">IMAP 추진기</span></div>
+              <div style="font-size:11px; color:#9ca3af;"><span class="th">ตรวจจับเมลใน 0.5 วินาที</span><span class="en">Push detect in 0.5s</span><span class="ko">0.5초 내 푸시 감지</span></div>
             </div>
             <div style="background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08); border-radius:14px; padding:12px 14px;">
               <div style="font-size:11px; font-weight:800; color:var(--teal); letter-spacing:.05em; margin-bottom:4px;">TLS / AES-256</div>
-              <div style="font-size:12px; font-weight:700; color:#fff;"><span class="th">เกราะ TLS / AES-256</span><span class="en">TLS 1.3 Armor</span></div>
-              <div style="font-size:11px; color:#9ca3af;"><span class="th">เก็บในเครื่อง ไม่ส่งออกนอก</span><span class="en">100% On-Premise</span></div>
+              <div style="font-size:12px; font-weight:700; color:#fff;"><span class="th">เกราะ TLS / AES-256</span><span class="en">TLS 1.3 Armor</span><span class="ko">TLS 1.3 아머</span></div>
+              <div style="font-size:11px; color:#9ca3af;"><span class="th">เก็บในเครื่อง ไม่ส่งออกนอก</span><span class="en">100% On-Premise</span><span class="ko">100% 사내 보안 처리</span></div>
             </div>
             <div style="background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08); border-radius:14px; padding:12px 14px;">
               <div style="font-size:11px; font-weight:800; color:var(--vio); letter-spacing:.05em; margin-bottom:4px;">AUTO-ROUTE</div>
-              <div style="font-size:12px; font-weight:700; color:#fff;"><span class="th">ช่องเก็บไฟล์อัจฉริยะ</span><span class="en">Cargo Bay</span></div>
-              <div style="font-size:11px; color:#9ca3af;"><span class="th">แยก PDF, Excel, .MSG</span><span class="en">Auto-route attachments</span></div>
+              <div style="font-size:12px; font-weight:700; color:#fff;"><span class="th">ช่องเก็บไฟล์อัจฉริยะ</span><span class="en">Cargo Bay</span><span class="ko">카고 베이</span></div>
+              <div style="font-size:11px; color:#9ca3af;"><span class="th">แยก PDF, Excel, .MSG</span><span class="en">Auto-route attachments</span><span class="ko">첨부파일 자동 분류</span></div>
             </div>
             <div style="background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08); border-radius:14px; padding:12px 14px;">
               <div style="font-size:11px; font-weight:800; color:#38bdf8; letter-spacing:.05em; margin-bottom:4px;">ZERO-INBOX</div>
-              <div style="font-size:12px; font-weight:700; color:#fff;"><span class="th">Zero-Inbox Power</span><span class="en">Zero-Inbox Force</span></div>
-              <div style="font-size:11px; color:#9ca3af;"><span class="th">จัดระเบียบตามกฎอัตโนมัติ</span><span class="en">Rules & audit logging</span></div>
+              <div style="font-size:12px; font-weight:700; color:#fff;"><span class="th">Zero-Inbox Power</span><span class="en">Zero-Inbox Force</span><span class="ko">Zero-Inbox 포스</span></div>
+              <div style="font-size:11px; color:#9ca3af;"><span class="th">จัดระเบียบตามกฎอัตโนมัติ</span><span class="en">Rules & audit logging</span><span class="ko">자동 규칙 & 감사 로그</span></div>
             </div>
           </div>
         </div>
@@ -813,19 +813,19 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         <div>
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">
             <span style="font-size:12px; font-weight:700; color:var(--brand); letter-spacing:1px; text-transform:uppercase;">
-              <span class="th">สถานีทดสอบจำลองภารกิจ</span><span class="en">Mission Simulator Station</span>
+              <span class="th">สถานีทดสอบจำลองภารกิจ</span><span class="en">Mission Simulator Station</span><span class="ko">미션 시뮬레이터 스테이션</span>
             </span>
             <span style="background:rgba(48,213,200,.15); color:var(--teal); padding:3px 10px; border-radius:999px; font-size:11px; font-weight:700;">RETRO 2D PIXEL ARCADE</span>
           </div>
 
           <h3 style="font-size:24px; font-weight:800; line-height:1.3; margin:0 0 12px; color:#fff;">
             <span class="th">สวมบทบาทเป็น EmailMan<br>บินฝ่าด่านไซเบอร์ส่งเอกสารถึง Client!</span>
-            <span class="en">Take Control of EmailMan<br>Deliver Packets Across Cyber Networks!</span>
+            <span class="en">Take Control of EmailMan<br>Deliver Packets Across Cyber Networks!</span><span class="ko">EmailMan을 조종하여<br>사이버 네트워크 너머로 문서를 안전하게 배달하세요!</span>
           </h3>
 
           <p style="font-size:14px; color:#9ca3af; line-height:1.65; margin:0 0 20px;">
             <span class="th">ทดสอบทักษะการบังคับซองจดหมายไอพ่น หลบหลีกสแปมบ็อต ไวรัสโทรจัน และเลเซอร์ไฟร์วอลล์ เก็บไฟล์ Invoice และเอกสารงบการเงินสะสมคะแนนคอมโบเพื่อทำลายสถิติ High Score!</span>
-            <span class="en">Pilot your packet courier through network hops, dodge rogue Spam Bots and Trojan Viruses, collect invoice documents, and set a new world high score!</span>
+            <span class="en">Pilot your packet courier through network hops, dodge rogue Spam Bots and Trojan Viruses, collect invoice documents, and set a new world high score!</span><span class="ko">패킷 쿠리어를 조종해 스팸 봇과 트로이 목마 바이러스를 피하고, 청구서 PDF를 수집하여 세계 최고 기록에 도전하세요!</span>
           </p>
 
           <!-- Retro Arcade Screen Mockup -->
@@ -860,11 +860,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         <div style="margin-top:28px; display:flex; flex-direction:column; gap:12px;">
           <a href="game.html" class="btn" style="background:linear-gradient(135deg,var(--teal),var(--brand)); color:#07080d; font-weight:800; font-size:15px; text-align:center; padding:15px 28px; box-shadow:0 10px 30px rgba(48,213,200,.4);">
             <span class="th">เล่นเกม EmailMan ทันที (Play Free Minigame) →</span>
-            <span class="en">Play EmailMan Minigame Free →</span>
+            <span class="en">Play EmailMan Minigame Free →</span><span class="ko">EmailMan 미니게임 무료 플레이 →</span>
           </a>
           <div style="text-align:center; font-size:12px; color:#6b7280;">
             <span class="th">เล่นได้ทันทีบนเบราว์เซอร์ ไม่ต้องติดตั้ง 100% Client-Side บน GitHub Pages</span>
-            <span class="en">Instant Play in browser · No install required · 100% on GitHub Pages</span>
+            <span class="en">Instant Play in browser · No install required · 100% on GitHub Pages</span><span class="ko">브라우저에서 즉시 플레이 · 설치 불필요 · 100% GitHub Pages 호스팅</span>
           </div>
         </div>
       </div>
@@ -874,19 +874,19 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 </section>
 
 <section id="custom"><div class="wrap"><div class="glow rv"><div class="gi dk">
-<div><div class="eb">Case by Case</div><h2><span class="th">ซัพพอร์ตเฉพาะองค์กร<br><span class="grad">Custom ตามที่ต้องการ</span></span><span class="en">Support built around you.<br><span class="grad">Customized your way.</span></span></h2>
-<p><span class="th">ทุกองค์กรมีกระบวนการไม่เหมือนกัน เราจึงปรับฟีเจอร์และ Workflow ให้ตรงกับการใช้งานจริง พร้อมดูแลหลังการติดตั้ง</span><span class="en">Every organization works differently, so we tailor features and workflows to your real use and support you after deployment.</span></p></div>
+<div><div class="eb">Case by Case</div><h2><span class="th">ซัพพอร์ตเฉพาะองค์กร<br><span class="grad">Custom ตามที่ต้องการ</span></span><span class="en">Support built around you.<br><span class="grad">Customized your way.</span></span><span class="ko">귀사에 맞춘 전담 지원.<br><span class="grad">완벽한 커스터마이징.</span></span></h2>
+<p><span class="th">ทุกองค์กรมีกระบวนการไม่เหมือนกัน เราจึงปรับฟีเจอร์และ Workflow ให้ตรงกับการใช้งานจริง พร้อมดูแลหลังการติดตั้ง</span><span class="en">Every organization works differently, so we tailor features and workflows to your real use and support you after deployment.</span><span class="ko">모든 조직의 업무 방식은 다릅니다. 실제 업무 환경에 맞춰 기능과 워크플로를 맞춤 제작하고 구축 이후에도 지속적으로 지원합니다.</span></p></div>
 <ul>
-<li><span class="th">ปรับกฎและรูปแบบการตั้งชื่อไฟล์</span><span class="en">Custom rules and file naming</span></li>
-<li><span class="th">เชื่อมต่อระบบภายในองค์กร</span><span class="en">Integration with internal systems</span></li>
-<li><span class="th">พัฒนาฟีเจอร์เพิ่มตามโจทย์</span><span class="en">Extra features built to your brief</span></li>
-<li><span class="th">ทีมซัพพอร์ตดูแลต่อเนื่อง</span><span class="en">Ongoing dedicated support</span></li>
+<li><span class="th">ปรับกฎและรูปแบบการตั้งชื่อไฟล์</span><span class="en">Custom rules and file naming</span><span class="ko">맞춤형 분류 규칙 및 파일 명명 방식</span></li>
+<li><span class="th">เชื่อมต่อระบบภายในองค์กร</span><span class="en">Integration with internal systems</span><span class="ko">사내 ERP 및 내부 시스템 연동</span></li>
+<li><span class="th">พัฒนาฟีเจอร์เพิ่มตามโจทย์</span><span class="en">Extra features built to your brief</span><span class="ko">요구사항에 맞춘 추가 기능 개발</span></li>
+<li><span class="th">ทีมซัพพอร์ตดูแลต่อเนื่อง</span><span class="en">Ongoing dedicated support</span><span class="ko">지속적인 전담 기술 지원 및 유지보수</span></li>
 </ul></div></div></div></section>
 
 <section id="contact" class="ct dk"><div class="orb o1" style="opacity:.3"></div><div class="orb o2" style="opacity:.3"></div>
 <div class="wrap" style="position:relative;z-index:2">
-<h2 class="rv"><span class="th">พร้อมจัดระเบียบ<br>อีเมลองค์กรของคุณ<span class="grad">?</span></span><span class="en">Ready to organize<br>your company email<span class="grad">?</span></span></h2>
-<p class="sub rv d1"><span class="th">ราคาขึ้นอยู่กับขอบเขตและความต้องการ กรุณาติดต่อทีมงานเพื่อรับใบเสนอราคาและคำปรึกษา</span><span class="en">Pricing depends on your scope and requirements. Contact our team for a quote and consultation.</span></p>
+<h2 class="rv"><span class="th">พร้อมจัดระเบียบ<br>อีเมลองค์กรของคุณ<span class="grad">?</span></span><span class="en">Ready to organize<br>your company email<span class="grad">?</span></span><span class="ko">우리 회사 이메일 정리,<br>지금 시작해 볼까요<span class="grad">?</span></span></h2>
+<p class="sub rv d1"><span class="th">ราคาขึ้นอยู่กับขอบเขตและความต้องการ กรุณาติดต่อทีมงานเพื่อรับใบเสนอราคาและคำปรึกษา</span><span class="en">Pricing depends on your scope and requirements. Contact our team for a quote and consultation.</span><span class="ko">도입 규모와 요구사항에 따라 맞춤형 견적을 제공합니다. 상담 및 견적 문의를 위해 언제든 연락해 주세요.</span></p>
 <div class="contact-hub rv d2">
   <!-- Email Action Button -->
   <a class="contact-pill email" href="mailto:teraphanmail@gmail.com?subject=Email%20to%20Folder%20Inquiry" title="ส่งอีเมลติดต่อเรา">
@@ -898,7 +898,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
       <span class="live-dot pulse-blue"></span>
     </div>
     <div class="cp-content">
-      <span class="cp-sub"><span class="th">ติดต่อผ่านอีเมล · ตอบกลับใน 24 ชม.</span><span class="en">EMAIL INQUIRY · 24H RESPONSE</span></span>
+      <span class="cp-sub"><span class="th">ติดต่อผ่านอีเมล · ตอบกลับใน 24 ชม.</span><span class="en">EMAIL INQUIRY · 24H RESPONSE</span><span class="ko">이메일 문의 · 24시간 내 답변</span></span>
       <span class="cp-main">teraphanmail@gmail.com</span>
     </div>
     <div class="cp-arrow">
@@ -917,7 +917,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
       <span class="live-dot pulse-green"></span>
     </div>
     <div class="cp-content">
-      <span class="cp-sub"><span class="th">สายด่วนปรึกษา · พร้อมรับสาย</span><span class="en">DIRECT HOTLINE · AVAILABLE NOW</span></span>
+      <span class="cp-sub"><span class="th">สายด่วนปรึกษา · พร้อมรับสาย</span><span class="en">DIRECT HOTLINE · AVAILABLE NOW</span><span class="ko">직통 상담 전화 · 즉시 연결</span></span>
       <span class="cp-main">094-562-0859</span>
     </div>
     <div class="cp-arrow">
@@ -930,13 +930,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 </div></section>
 </main>
 
-<div class="gh"><a href="https://github.com" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="th">เว็บไซต์นี้โฮสต์ด้วย GitHub</span><span class="en">This website is hosted on GitHub</span></a></div>
+<div class="gh"><a href="https://github.com" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="th">เว็บไซต์นี้โฮสต์ด้วย GitHub</span><span class="en">This website is hosted on GitHub</span><span class="ko">이 웹사이트는 GitHub에서 호스팅됩니다</span></a></div>
 <footer class="dk"><div class="wrap"><div>© 2026 Email to Folder Dev Team · emailtofolder.com</div><div>Bangkok, Thailand · 094-562-0859</div></div></footer>
 
 <script>
 (function(){
 var h=document.documentElement,l="th";
-try{var s=localStorage.getItem("lang");if(s==="th"||s==="en")l=s}catch(e){}
+try{var s=localStorage.getItem("lang");if(s==="th"||s==="en"||s==="ko")l=s}catch(e){}
 function set(x){h.lang=x;try{localStorage.setItem("lang",x)}catch(e){}}
 set(l);
 document.querySelectorAll(".lang button").forEach(function(b){b.onclick=function(){set(b.dataset.l)}});

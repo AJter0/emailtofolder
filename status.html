@@ -33,7 +33,7 @@
 }
 </script>
 
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Prompt:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Prompt:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap">
 <style>
 :root{
   --bg:#ffffff;
@@ -66,7 +66,7 @@ html[lang=en] body,html[lang=en] button,html[lang=en] input,html[lang=en] select
   font-family:'Inter','Prompt',system-ui,-apple-system,sans-serif;
 }
 body{background:var(--bg);color:var(--ink);overflow-x:hidden}
-html[lang=th] .en,html[lang=en] .th{display:none}
+html[lang=th] .en,html[lang=th] .ko,html[lang=en] .th,html[lang=en] .ko,html[lang=ko] .th,html[lang=ko] .en{display:none}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
 .grad{background:linear-gradient(100deg,var(--brand),var(--teal) 50%,var(--vio));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite}
@@ -86,7 +86,8 @@ a{color:inherit;text-decoration:none}
 .nav .r{display:flex;gap:8px;align-items:center;flex-shrink:0}
 .nav .lang{display:flex;background:#f5f5f7;border-radius:999px;padding:2px}
 .nav .lang button{border:0;background:none;color:#6e6e73;font-weight:600;font-size:12px;font-family:inherit;padding:5px 11px;border-radius:999px;cursor:pointer;transition:.3s;line-height:1.4}
-html[lang=th] .nav [data-l=th],html[lang=en] .nav [data-l=en]{background:#1d1d1f;color:#ffffff}
+html[lang=th] .nav [data-l=th],html[lang=en] .nav [data-l=en],html[lang=ko] .nav [data-l=ko]{background:#1d1d1f;color:#ffffff}
+html[lang=ko] body,html[lang=ko] button,html[lang=ko] input,html[lang=ko] select,html[lang=ko] textarea,html[lang=ko] .nav{font-family:'Noto Sans KR','Inter','Prompt',system-ui,-apple-system,sans-serif}
 .btn{position:relative;overflow:hidden;display:inline-block;background:var(--brand);color:#fff;padding:13px 26px;border-radius:999px;font-weight:600;font-size:15px;border:0;cursor:pointer;font-family:inherit;transition:transform .3s,box-shadow .3s}
 .btn:hover{transform:scale(1.04);box-shadow:0 10px 34px rgba(10,132,255,.45)}
 .btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);animation:shim 3.5s infinite}
@@ -417,8 +418,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 <div id="bar"></div>
 <div class="nav">
 <a href="index.html#top" class="logo"><img src="favicon.svg" class="logo-mark" alt="Email to Folder Logo" width="28" height="28"><span class="logo-txt">emailtofolder<span class="logo-tld">.com</span></span></a>
-<div class="links"><a href="index.html#features"><span class="th">จุดเด่น</span><span class="en">Features</span></a><a href="index.html#how"><span class="th">วิธีทำงาน</span><span class="en">How it works</span></a><a href="status.html" class="active"><span class="th">สถานะอีเมล</span><span class="en">Status</span></a><a href="extension.html"><span class="th">ส่วนขยาย Chrome</span><span class="en">Chrome Plugin</span></a><a href="infographic.html"><span class="th">อินโฟกราฟิก</span><span class="en">Infographic</span></a><a href="articles/"><span class="th">บทความ</span><span class="en">Articles</span></a><a href="game.html"><span class="th">มินิเกม</span><span class="en">Mini Game</span></a><a href="index.html#download"><span class="th">ดาวน์โหลด</span><span class="en">Download</span></a><a href="index.html#contact"><span class="th">ติดต่อ</span><span class="en">Contact</span></a></div>
-<div class="r"><div class="lang"><button data-l="th">TH</button><button data-l="en">EN</button></div><a class="btn sm" href="index.html#download" style="background:linear-gradient(135deg,var(--brand),var(--vio))"><span class="th">ดาวน์โหลดฟรี</span><span class="en">Free Download</span></a></div>
+<div class="links"><a href="index.html#features"><span class="th">จุดเด่น</span><span class="en">Features</span><span class="ko">주요 기능</span></a><a href="index.html#how"><span class="th">วิธีทำงาน</span><span class="en">How it works</span><span class="ko">작동 방식</span></a><a href="status.html" class="active"><span class="th">สถานะอีเมล</span><span class="en">Status</span><span class="ko">서버 상태</span></a><a href="extension.html"><span class="th">ส่วนขยาย Chrome</span><span class="en">Chrome Plugin</span><span class="ko">Chrome 확장 프로그램</span></a><a href="infographic.html"><span class="th">อินโฟกราฟิก</span><span class="en">Infographic</span><span class="ko">인포그래픽</span></a><a href="articles/"><span class="th">บทความ</span><span class="en">Articles</span><span class="ko">기술 문서</span></a><a href="game.html"><span class="th">มินิเกม</span><span class="en">Mini Game</span><span class="ko">미니게임</span></a><a href="index.html#download"><span class="th">ดาวน์โหลด</span><span class="en">Download</span><span class="ko">다운로드</span></a><a href="index.html#contact"><span class="th">ติดต่อ</span><span class="en">Contact</span><span class="ko">문의하기</span></a></div>
+<div class="r"><div class="lang"><button data-l="th">TH</button><button data-l="en">EN</button><button data-l="ko">KO</button></div><a class="btn sm" href="index.html#download" style="background:linear-gradient(135deg,var(--brand),var(--vio))"><span class="th">ดาวน์โหลดฟรี</span><span class="en">Free Download</span><span class="ko">무료 다운로드</span></a></div>
 </div>
 
 <main>
@@ -429,50 +430,50 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
       <div class="pill">
         <span class="live-pulse"></span>
         <span class="th">GMAIL &amp; MICROSOFT OUTLOOK · GLOBAL ORIGIN SERVER TELEMETRY</span>
-        <span class="en">GMAIL &amp; MICROSOFT OUTLOOK · GLOBAL ORIGIN SERVER TELEMETRY</span>
+        <span class="en">GMAIL &amp; MICROSOFT OUTLOOK · GLOBAL ORIGIN SERVER TELEMETRY</span><span class="ko">GMAIL &amp; MICROSOFT OUTLOOK · 글로벌 오리진 서버 텔레메트리</span>
       </div>
       <h1>
         <span class="th">แผนที่โลกติดตามสถานะ <span class="grad">Gmail &amp; Outlook Origin Servers</span></span>
-        <span class="en">Global Origin Server Map for <span class="grad">Gmail &amp; Microsoft Outlook</span></span>
+        <span class="en">Global Origin Server Map for <span class="grad">Gmail &amp; Microsoft Outlook</span></span><span class="ko"><span class="grad">Gmail &amp; Microsoft Outlook</span> 글로벌 오리진 서버 맵</span>
       </h1>
       <p class="lead">
         <span class="th">ตรวจสอบสถานะ Up/Down, ค่าความหน่วง (Edge Latency) และเซิร์ฟเวอร์ต้นทาง (Origin Data Centers) ของ <b>Gmail (Google Workspace)</b> และ <b>Microsoft Outlook (Microsoft 365 / Exchange Online)</b> ทั้ง 12 ศูนย์ข้อมูลหลักทั่วโลกแบบเรียลไทม์</span>
-        <span class="en">Real-time operational telemetry, edge ping (ms), and MX verification across all 12 global Origin Server clusters for <b>Gmail (Google Workspace)</b> and <b>Microsoft Outlook (Microsoft 365 / Exchange Online)</b>.</span>
+        <span class="en">Real-time operational telemetry, edge ping (ms), and MX verification across all 12 global Origin Server clusters for <b>Gmail (Google Workspace)</b> and <b>Microsoft Outlook (Microsoft 365 / Exchange Online)</b>.</span><span class="ko">전 세계 12개 주요 <b>Gmail (Google Workspace)</b> 및 <b>Microsoft Outlook (Microsoft 365 / Exchange Online)</b> 오리진 데이터센터 클러스터의 실시간 상태, 엣지 핑(ms), MX 라우팅을 모니터링합니다.</span>
       </p>
 
       <!-- 4-Card KPI Summary Bar -->
       <div class="kpi-grid">
         <div class="kpi-card">
           <div class="kpi-lbl">
-            <span><span class="th">เซิร์ฟเวอร์ต้นทาง Gmail</span><span class="en">Gmail Origin Clusters</span></span>
+            <span><span class="th">เซิร์ฟเวอร์ต้นทาง Gmail</span><span class="en">Gmail Origin Clusters</span><span class="ko">Gmail 오리진 클러스터</span></span>
             <span class="kpi-badge gmail">GMAIL</span>
           </div>
           <div class="kpi-val ok" id="kpiGmailVal">6 / 6 UP</div>
-          <div class="kpi-sub"><span class="th">IMAP :993 · SMTP :587 · Gmail API</span><span class="en">IMAP :993 · SMTP :587 · Gmail API</span></div>
+          <div class="kpi-sub"><span class="th">IMAP :993 · SMTP :587 · Gmail API</span><span class="en">IMAP :993 · SMTP :587 · Gmail API</span><span class="ko">IMAP :993 · SMTP :587 · Gmail API</span></div>
         </div>
         <div class="kpi-card">
           <div class="kpi-lbl">
-            <span><span class="th">เซิร์ฟเวอร์ต้นทาง Outlook</span><span class="en">Outlook / M365 Clusters</span></span>
+            <span><span class="th">เซิร์ฟเวอร์ต้นทาง Outlook</span><span class="en">Outlook / M365 Clusters</span><span class="ko">Outlook / M365 클러스터</span></span>
             <span class="kpi-badge outlook">OUTLOOK</span>
           </div>
           <div class="kpi-val ok" id="kpiOutlookVal">6 / 6 UP</div>
-          <div class="kpi-sub"><span class="th">Exchange Online · MAPI · Graph API</span><span class="en">Exchange Online · MAPI · Graph API</span></div>
+          <div class="kpi-sub"><span class="th">Exchange Online · MAPI · Graph API</span><span class="en">Exchange Online · MAPI · Graph API</span><span class="ko">Exchange Online · MAPI · Graph API</span></div>
         </div>
         <div class="kpi-card">
           <div class="kpi-lbl">
-            <span><span class="th">เกตเวย์เอเชีย (ใกล้ไทยที่สุด)</span><span class="en">Closest SE Asia Gateway</span></span>
+            <span><span class="th">เกตเวย์เอเชีย (ใกล้ไทยที่สุด)</span><span class="en">Closest SE Asia Gateway</span><span class="ko">최단거리 아시아 게이트웨이</span></span>
             <span style="color:var(--ok);font-weight:700">● SG</span>
           </div>
           <div class="kpi-val brand" id="kpiApacPing">— ms</div>
-          <div class="kpi-sub"><span class="th">Singapore (asia-southeast1 / APCPRD01)</span><span class="en">Singapore (asia-southeast1 / APCPRD01)</span></div>
+          <div class="kpi-sub"><span class="th">Singapore (asia-southeast1 / APCPRD01)</span><span class="en">Singapore (asia-southeast1 / APCPRD01)</span><span class="ko">싱가포르 (asia-southeast1 / APCPRD01)</span></div>
         </div>
         <div class="kpi-card">
           <div class="kpi-lbl">
-            <span><span class="th">ความเร็วเฉลี่ยทั่วโลก (12 โหนด)</span><span class="en">Global Avg Latency (12 Nodes)</span></span>
+            <span><span class="th">ความเร็วเฉลี่ยทั่วโลก (12 โหนด)</span><span class="en">Global Avg Latency (12 Nodes)</span><span class="ko">글로벌 평균 지연 시간 (12개 노드)</span></span>
             <span id="kpiLastCheck" style="font-size:11px;color:var(--mute)">Live</span>
           </div>
           <div class="kpi-val" id="kpiGlobalAvg">— ms</div>
-          <div class="kpi-sub"><span class="th">อัปเดตอัตโนมัติทุก 60 วินาที</span><span class="en">Auto-probing every 60 seconds</span></div>
+          <div class="kpi-sub"><span class="th">อัปเดตอัตโนมัติทุก 60 วินาที</span><span class="en">Auto-probing every 60 seconds</span><span class="ko">60초마다 자동 측정</span></div>
         </div>
       </div>
 
@@ -492,18 +493,18 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
               </div>
               <div class="map-subtitle">
                 <span class="th">ชี้หรือคลิกที่โหนด Origin Server บนแผนที่โลกเพื่อดูค่า Ping (ms), รหัสศูนย์ข้อมูล และชื่อเซิร์ฟเวอร์ MX</span>
-                <span class="en">Hover or click any Gmail or Outlook Origin Server node on the map to inspect live ping &amp; MX routing</span>
+                <span class="en">Hover or click any Gmail or Outlook Origin Server node on the map to inspect live ping &amp; MX routing</span><span class="ko">지도 위의 Gmail 또는 Outlook 오리진 서버 노드에 마우스를 올리거나 클릭하여 실시간 핑 및 MX 상태를 확인하세요</span>
               </div>
             </div>
           </div>
           <div class="map-reg-btns" id="mapRegBtns">
-            <button type="button" class="reg-btn active" data-reg="all"><span class="th">ทั้งหมด (12 โหนด)</span><span class="en">All Origins (12)</span></button>
-            <button type="button" class="reg-btn" data-reg="gmail"><span class="th">เฉพาะ Gmail (6)</span><span class="en">Gmail Only (6)</span></button>
-            <button type="button" class="reg-btn" data-reg="outlook"><span class="th">เฉพาะ Outlook (6)</span><span class="en">Outlook Only (6)</span></button>
-            <button type="button" class="reg-btn" data-reg="americas"><span class="th">อเมริกา (6)</span><span class="en">Americas (6)</span></button>
-            <button type="button" class="reg-btn" data-reg="europe"><span class="th">ยุโรป (2)</span><span class="en">Europe (2)</span></button>
-            <button type="button" class="reg-btn" data-reg="apac"><span class="th">เอเชีย-แปซิฟิก (4)</span><span class="en">Asia-Pacific (4)</span></button>
-            <button type="button" class="reg-btn" id="mapRefreshBtn"><span class="th">สแกนใหม่</span><span class="en">Rescan Now</span></button>
+            <button type="button" class="reg-btn active" data-reg="all"><span class="th">ทั้งหมด (12 โหนด)</span><span class="en">All Origins (12)</span><span class="ko">전체 오리진 (12)</span></button>
+            <button type="button" class="reg-btn" data-reg="gmail"><span class="th">เฉพาะ Gmail (6)</span><span class="en">Gmail Only (6)</span><span class="ko">Gmail 전용 (6)</span></button>
+            <button type="button" class="reg-btn" data-reg="outlook"><span class="th">เฉพาะ Outlook (6)</span><span class="en">Outlook Only (6)</span><span class="ko">Outlook 전용 (6)</span></button>
+            <button type="button" class="reg-btn" data-reg="americas"><span class="th">อเมริกา (6)</span><span class="en">Americas (6)</span><span class="ko">아메리카 (6)</span></button>
+            <button type="button" class="reg-btn" data-reg="europe"><span class="th">ยุโรป (2)</span><span class="en">Europe (2)</span><span class="ko">유럽 (2)</span></button>
+            <button type="button" class="reg-btn" data-reg="apac"><span class="th">เอเชีย-แปซิฟิก (4)</span><span class="en">Asia-Pacific (4)</span><span class="ko">아시아-태평양 (4)</span></button>
+            <button type="button" class="reg-btn" id="mapRefreshBtn"><span class="th">สแกนใหม่</span><span class="en">Rescan Now</span><span class="ko">즉시 재스캔</span></button>
           </div>
         </div>
 
@@ -607,9 +608,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
       <!-- Filter & Search Toolbar -->
       <div class="toolbar">
         <div class="cat-pills" id="catPills">
-          <button type="button" class="cat-pill active" data-cat="all"><span class="th">เซิร์ฟเวอร์ต้นทางทั้งหมด (12)</span><span class="en">All Origin Servers (12)</span></button>
-          <button type="button" class="cat-pill" data-cat="gmail"><span class="th">Gmail / Google Workspace Origins (6)</span><span class="en">Gmail / Google Workspace Origins (6)</span></button>
-          <button type="button" class="cat-pill" data-cat="outlook"><span class="th">Microsoft Outlook / M365 Origins (6)</span><span class="en">Microsoft Outlook / M365 Origins (6)</span></button>
+          <button type="button" class="cat-pill active" data-cat="all"><span class="th">เซิร์ฟเวอร์ต้นทางทั้งหมด (12)</span><span class="en">All Origin Servers (12)</span><span class="ko">전체 오리진 서버 (12)</span></button>
+          <button type="button" class="cat-pill" data-cat="gmail"><span class="th">Gmail / Google Workspace Origins (6)</span><span class="en">Gmail / Google Workspace Origins (6)</span><span class="ko">Gmail / Google Workspace 오리진 (6)</span></button>
+          <button type="button" class="cat-pill" data-cat="outlook"><span class="th">Microsoft Outlook / M365 Origins (6)</span><span class="en">Microsoft Outlook / M365 Origins (6)</span><span class="ko">Microsoft Outlook / M365 오리진 (6)</span></button>
         </div>
         <div class="search-wrap">
           <input type="search" class="search-in" id="brandSearch" placeholder="ค้นหาภูมิภาค เมือง หรือรหัสเซิร์ฟเวอร์...">
@@ -623,10 +624,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
       <div class="domain-box">
         <div class="domain-head">
           <div>
-            <h2><span class="th">ตรวจสอบว่าโดเมนองค์กรของคุณใช้ Origin Server ของ Gmail หรือ Outlook (MX / SPF / DMARC Inspector)</span><span class="en">Inspect Your Domain's Gmail or Outlook Origin MX Routing (Live DNS Inspector)</span></h2>
+            <h2><span class="th">ตรวจสอบว่าโดเมนองค์กรของคุณใช้ Origin Server ของ Gmail หรือ Outlook (MX / SPF / DMARC Inspector)</span><span class="en">Inspect Your Domain's Gmail or Outlook Origin MX Routing (Live DNS Inspector)</span><span class="ko">기업 도메인의 Gmail / Outlook 오리진 MX 라우팅 검사기 (실시간 DNS 검사)</span></h2>
             <div style="font-size:13.5px;color:var(--mute);margin-top:3px;">
               <span class="th">พิมพ์ชื่อโดเมนบริษัทของคุณเพื่อตรวจสอบแบบเรียลไทม์ว่าชี้ MX ไปยัง Google Workspace หรือ Microsoft 365 Exchange Online</span>
-              <span class="en">Enter any domain to verify live MX mail exchangers, SPF, and DMARC policies via Google &amp; Cloudflare DNS-over-HTTPS.</span>
+              <span class="en">Enter any domain to verify live MX mail exchangers, SPF, and DMARC policies via Google &amp; Cloudflare DNS-over-HTTPS.</span><span class="ko">도메인을 입력하여 Google 및 Cloudflare DNS-over-HTTPS를 통해 실시간 MX 메일 서버, SPF, DMARC 정책을 확인하세요.</span>
             </div>
           </div>
         </div>
@@ -634,15 +635,15 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
           <input type="text" class="domain-input" id="domainInput" placeholder="เช่น company.co.th, gmail.com, outlook.com, office365.com" required>
           <button type="submit" class="btn sm" id="domainCheckBtn" style="padding:11px 22px;font-size:14px;">
             <span class="th">ตรวจสอบโดเมนทันที</span>
-            <span class="en">Check Domain Now</span>
+            <span class="en">Check Domain Now</span><span class="ko">도메인 즉시 확인</span>
           </button>
           <button type="button" class="btn ghost sm" id="recheckAllBtn" style="padding:11px 18px;font-size:14px;border:1px solid var(--line);">
             <span class="th">สแกนทั้ง 12 โหนดใหม่</span>
-            <span class="en">Rescan All 12 Origins</span>
+            <span class="en">Rescan All 12 Origins</span><span class="ko">12개 오리진 전체 재스캔</span>
           </button>
         </form>
         <div class="quick-domains">
-          <span><span class="th">ทดสอบด่วน:</span><span class="en">Quick test:</span></span>
+          <span><span class="th">ทดสอบด่วน:</span><span class="en">Quick test:</span><span class="ko">빠른 테스트:</span></span>
           <span class="qd-chip" data-dom="gmail.com">gmail.com</span>
           <span class="qd-chip" data-dom="outlook.com">outlook.com</span>
           <span class="qd-chip" data-dom="office365.com">office365.com</span>
@@ -662,11 +663,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
             <span class="api-badge">OPEN EMAIL SECURITY &amp; DELIVERABILITY API v1.0</span>
             <h2 style="margin:10px 0 6px;font-size:clamp(20px,3vw,26px);color:#fff;">
               <span class="th">API สำหรับผู้ใช้งานอีเมล: ตรวจสอบความปลอดภัยอีเมล, สแกนอีเมลปลอม (BEC) &amp; วิเคราะห์ Header</span>
-              <span class="en">Email User Utility API: Spoofing Risk Audit, Disposable Detector &amp; Header Phishing Analyzer</span>
+              <span class="en">Email User Utility API: Spoofing Risk Audit, Disposable Detector &amp; Header Phishing Analyzer</span><span class="ko">이메일 보안 유틸리티 API: 스푸핑 위험 진단, 일회용 메일 탐지 및 헤더 피싱 분석기</span>
             </h2>
             <div style="font-size:13.5px;color:#94a3b8;max-width:820px;">
               <span class="th">ช่วยให้ผู้ใช้ <b>Outlook / Gmail / อีเมลองค์กร</b> ตรวจสอบความน่าเชื่อถือของอีเมลคู่ค้าก่อนเปิดไฟล์แนบใบแจ้งหนี้ (Invoice) พร้อม JSON API เปิดให้ระบบภายในองค์กรเรียกใช้งานได้ฟรี</span>
-              <span class="en">Empowering email users and IT teams to verify sender authenticity, detect disposable burner emails, inspect raw headers for BEC spoofing, and integrate via JSON API.</span>
+              <span class="en">Empowering email users and IT teams to verify sender authenticity, detect disposable burner emails, inspect raw headers for BEC spoofing, and integrate via JSON API.</span><span class="ko">발신자 진위 확인, 일회용 버너 이메일 탐지, 원시 헤더 BEC 스푸핑 분석 및 JSON API 연동을 지원합니다.</span>
             </div>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
@@ -679,15 +680,15 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         <div class="api-tabs" id="apiTabs">
           <button type="button" class="api-tab active" data-tab="audit">
             <span class="th">1. ตรวจสอบความปลอดภัยอีเมล &amp; โดเมนคู่ค้า (Email Security Audit API)</span>
-            <span class="en">1. Email &amp; Domain Security Audit API</span>
+            <span class="en">1. Email &amp; Domain Security Audit API</span><span class="ko">1. 이메일 &amp; 도메인 보안 감사 API</span>
           </button>
           <button type="button" class="api-tab" data-tab="header">
             <span class="th">2. วิเคราะห์ Header ตรวจจับอีเมลปลอม / BEC (Raw Header Analyzer API)</span>
-            <span class="en">2. Raw Email Header Phishing Analyzer API</span>
+            <span class="en">2. Raw Email Header Phishing Analyzer API</span><span class="ko">2. 원시 이메일 헤더 피싱 분석 API</span>
           </button>
           <button type="button" class="api-tab" data-tab="docs">
             <span class="th">3. ตัวอย่างโค้ดเชื่อมต่อ API (Developer Code Snippet)</span>
-            <span class="en">3. Developer API Usage &amp; Docs</span>
+            <span class="en">3. Developer API Usage &amp; Docs</span><span class="ko">3. 개발자 API 사용법 &amp; 문서</span>
           </button>
         </div>
 
@@ -697,11 +698,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
             <input type="text" class="domain-input" id="apiAuditInput" value="accounting@gmail.com" placeholder="พิมพ์อีเมลผู้ส่ง เช่น billing@vendor.co.th, ceo@outlook.com หรือ mailinator.com" style="background:#070c18;color:#fff;border-color:rgba(56,189,248,.35);" required>
             <button type="submit" class="btn sm" style="padding:11px 22px;font-size:14px;">
               <span class="th">เรียก API ตรวจสอบอีเมล</span>
-              <span class="en">Run Email Security API</span>
+              <span class="en">Run Email Security API</span><span class="ko">이메일 보안 API 실행</span>
             </button>
           </form>
           <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px;font-size:12px;color:#94a3b8;align-items:center;">
-            <span><span class="th">ตัวอย่างการเรียก API:</span><span class="en">Try sample payloads:</span></span>
+            <span><span class="th">ตัวอย่างการเรียก API:</span><span class="en">Try sample payloads:</span><span class="ko">샘플 페이로드 테스트:</span></span>
             <button type="button" class="reg-btn api-sample-btn" data-val="accounting@gmail.com">accounting@gmail.com</button>
             <button type="button" class="reg-btn api-sample-btn" data-val="invoice@microsoft.com">invoice@microsoft.com</button>
             <button type="button" class="reg-btn api-sample-btn" data-val="support@proton.me">support@proton.me</button>
@@ -710,7 +711,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 
           <div class="api-split">
             <div class="api-card-inner" id="apiAuditVisual">
-              <div style="color:#94a3b8;font-size:13px;"><span class="th">กำลังประมวลผลผ่าน EmailUserSecurityAPI...</span><span class="en">Running EmailUserSecurityAPI...</span></div>
+              <div style="color:#94a3b8;font-size:13px;"><span class="th">กำลังประมวลผลผ่าน EmailUserSecurityAPI...</span><span class="en">Running EmailUserSecurityAPI...</span><span class="ko">EmailUserSecurityAPI 실행 중...</span></div>
             </div>
             <div>
               <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;font-size:11.5px;color:#94a3b8;">
@@ -727,18 +728,18 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
           <div style="margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
             <span style="font-size:13px;color:#cbd5e1;">
               <span class="th">วางส่วนหัวอีเมล (Message Source / Original Headers) จาก Outlook หรือ Gmail เพื่อตรวจหาการปลอมแปลงชื่อผู้ส่ง (Spoofing / CVE-2024-49040):</span>
-              <span class="en">Paste raw RFC 5322 email headers from Outlook or Gmail to detect Return-Path mismatch, Reply-To hijacking, and CVE-2024-49040 spoofing:</span>
+              <span class="en">Paste raw RFC 5322 email headers from Outlook or Gmail to detect Return-Path mismatch, Reply-To hijacking, and CVE-2024-49040 spoofing:</span><span class="ko">Outlook 또는 Gmail의 RFC 5322 원시 이메일 헤더를 붙여넣어 Return-Path 불일치, Reply-To 하이재킹, CVE-2024-49040 스푸핑을 탐지하세요:</span>
             </span>
             <div style="display:flex;gap:6px;flex-wrap:wrap;">
-              <button type="button" class="reg-btn" id="loadSpoofSampleBtn"><span class="th">โหลดตัวอย่างเมลปลอม (BEC Spoof)</span><span class="en">Load Spoofed BEC Sample</span></button>
-              <button type="button" class="reg-btn" id="loadCleanSampleBtn"><span class="th">โหลดตัวอย่างเมลปลอดภัย</span><span class="en">Load Clean Header Sample</span></button>
+              <button type="button" class="reg-btn" id="loadSpoofSampleBtn"><span class="th">โหลดตัวอย่างเมลปลอม (BEC Spoof)</span><span class="en">Load Spoofed BEC Sample</span><span class="ko">스푸핑된 BEC 샘플 불러오기</span></button>
+              <button type="button" class="reg-btn" id="loadCleanSampleBtn"><span class="th">โหลดตัวอย่างเมลปลอดภัย</span><span class="en">Load Clean Header Sample</span><span class="ko">정상 헤더 샘플 불러오기</span></button>
             </div>
           </div>
           <textarea class="api-textarea" id="apiHeaderInput" placeholder="From: CEO <ceo@company.co.th>&#10;Return-Path: <bounce@untrusted-mailer.xyz>&#10;Reply-To: <wire-transfer@attacker-domain.com>&#10;Subject: Urgent Invoice Payment&#10;Authentication-Results: mx.google.com; spf=fail; dmarc=fail"></textarea>
           <div style="margin:12px 0 16px;">
             <button type="button" class="btn sm" id="runHeaderApiBtn" style="padding:10px 22px;font-size:13.5px;">
               <span class="th">วิเคราะห์ Header ด้วย API ทันที</span>
-              <span class="en">Analyze Email Header Now</span>
+              <span class="en">Analyze Email Header Now</span><span class="ko">이메일 헤더 즉시 분석</span>
             </button>
           </div>
           <div class="api-split">
@@ -754,10 +755,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         <div class="api-pane" id="apiPane-docs">
           <div class="api-split">
             <div class="api-card-inner">
-              <h3 style="margin:0 0 8px;font-size:16px;color:#fff;"><span class="th">1. การเรียกใช้งานผ่าน JavaScript SDK บนเว็บหรือระบบภายใน</span><span class="en">1. JavaScript Client SDK Usage</span></h3>
+              <h3 style="margin:0 0 8px;font-size:16px;color:#fff;"><span class="th">1. การเรียกใช้งานผ่าน JavaScript SDK บนเว็บหรือระบบภายใน</span><span class="en">1. JavaScript Client SDK Usage</span><span class="ko">1. JavaScript 클라이언트 SDK 사용법</span></h3>
               <p style="font-size:12.5px;color:#94a3b8;margin:0 0 10px;">
                 <span class="th">สามารถนำสคริปต์ <code>email-security-api.js</code> ไปติดตั้งในระบบ ERP, หน้าเว็บรับใบวางบิล หรือปลั๊กอินขององค์กรเพื่อตรวจสอบอีเมลคู่ค้าอัตโนมัติ:</span>
-                <span class="en">Embed our lightweight zero-dependency SDK into your internal portal or billing workflow:</span>
+                <span class="en">Embed our lightweight zero-dependency SDK into your internal portal or billing workflow:</span><span class="ko">의존성 없는 경량 SDK를 사내 포털이나 결제 워크플로에 바로 임베드하세요:</span>
               </p>
               <pre class="api-json-pre">&lt;script src="https://emailtofolder.com/api/email-security-api.js"&gt;&lt;/script&gt;
 &lt;script&gt;
@@ -775,10 +776,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 &lt;/script&gt;</pre>
             </div>
             <div class="api-card-inner">
-              <h3 style="margin:0 0 8px;font-size:16px;color:#fff;"><span class="th">2. การดึง Feed ข่าวช่องโหว่อีเมลผ่าน REST JSON / RSS</span><span class="en">2. REST JSON &amp; RSS Vulnerability Endpoints</span></h3>
+              <h3 style="margin:0 0 8px;font-size:16px;color:#fff;"><span class="th">2. การดึง Feed ข่าวช่องโหว่อีเมลผ่าน REST JSON / RSS</span><span class="en">2. REST JSON &amp; RSS Vulnerability Endpoints</span><span class="ko">2. REST JSON &amp; RSS 취약점 엔드포인트</span></h3>
               <p style="font-size:12.5px;color:#94a3b8;margin:0 0 10px;">
                 <span class="th">รองรับการดึงข้อมูลด้วย <code>curl</code>, PowerAutomate, Slack/Teams Webhook หรือ RSS Reader สำหรับฝ่าย IT Security:</span>
-                <span class="en">Fetch structured CVE advisories via curl, SIEM scripts, or RSS readers:</span>
+                <span class="en">Fetch structured CVE advisories via curl, SIEM scripts, or RSS readers:</span><span class="ko">curl, SIEM 스크립트 또는 RSS 리더를 통해 구조화된 CVE 보안 권고를 가져오세요:</span>
               </p>
               <pre class="api-json-pre"># Fetch JSON Vulnerability Feed
 curl -s https://emailtofolder.com/api/email-vulnerabilities.json | jq '.items[] | {cve, cvss, severity, title_th}'
@@ -802,17 +803,17 @@ https://emailtofolder.com/api/email-vulnerabilities.xml</pre>
             </div>
             <h2 style="margin:10px 0 6px;font-size:clamp(21px,3vw,28px);">
               <span class="th">ฟีดข่าวช่องโหว่อีเมลและแจ้งเตือนภัยคุกคาม <span class="grad">(Email Vulnerability Feed)</span></span>
-              <span class="en">Email Vulnerability &amp; Security Advisories <span class="grad">(CVE / CISA KEV Feed)</span></span>
+              <span class="en">Email Vulnerability &amp; Security Advisories <span class="grad">(CVE / CISA KEV Feed)</span></span><span class="ko">이메일 취약점 &amp; 보안 권고 피드 <span class="grad">(CVE / CISA KEV)</span></span>
             </h2>
             <div style="font-size:13.5px;color:var(--mute);max-width:820px;">
               <span class="th">ติดตามช่องโหว่สำคัญของ <b>Microsoft Outlook, Gmail, Exchange Server, Roundcube, Exim, SMTP Smuggling</b> และแคมเปญหลอกลวงใบแจ้งหนี้ (BEC / Quishing) พร้อมแนวทางป้องกันสำหรับผู้ใช้งานอีเมล</span>
-              <span class="en">Curated security feed tracking critical vulnerabilities in Microsoft Outlook, Exchange, Gmail, Webmail, and SMTP servers with actionable mitigation steps for email users.</span>
+              <span class="en">Curated security feed tracking critical vulnerabilities in Microsoft Outlook, Exchange, Gmail, Webmail, and SMTP servers with actionable mitigation steps for email users.</span><span class="ko">Microsoft Outlook, Exchange, Gmail, 웹메일 및 SMTP 서버의 핵심 보안 취약점과 대응 가이드를 실시간으로 추적합니다.</span>
             </div>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
             <button type="button" class="btn ghost sm" id="syncNvdLiveBtn" style="border:1px solid var(--line);font-size:12.5px;padding:8px 14px;">
               <span class="th">ดึงข้อมูลล่าสุดจาก NIST NVD API</span>
-              <span class="en">Sync Live NIST NVD API</span>
+              <span class="en">Sync Live NIST NVD API</span><span class="ko">실시간 NIST NVD API 동기화</span>
             </button>
             <a href="api/email-vulnerabilities.json" target="_blank" rel="noopener" class="retest-btn" style="padding:7px 13px;font-size:12px;">JSON API ↗</a>
             <a href="api/email-vulnerabilities.xml" target="_blank" rel="noopener" class="retest-btn" style="padding:7px 13px;font-size:12px;">RSS Feed ↗</a>
@@ -821,11 +822,11 @@ https://emailtofolder.com/api/email-vulnerabilities.xml</pre>
 
         <div class="vuln-toolbar">
           <div class="vuln-filters" id="vulnFilters">
-            <button type="button" class="vf-btn active" data-vf="all"><span class="th">ทั้งหมด (All Advisories)</span><span class="en">All Advisories</span></button>
-            <button type="button" class="vf-btn" data-vf="CRITICAL"><span class="th">วิกฤต (Critical CVSS 9.0+)</span><span class="en">Critical (CVSS 9.0+)</span></button>
-            <button type="button" class="vf-btn" data-vf="KEV"><span class="th">ถูกโจมตีจริง (CISA KEV)</span><span class="en">Actively Exploited (CISA KEV)</span></button>
-            <button type="button" class="vf-btn" data-vf="outlook"><span class="th">Microsoft Outlook / Exchange</span><span class="en">Outlook / Exchange</span></button>
-            <button type="button" class="vf-btn" data-vf="smtp"><span class="th">Gmail / SMTP / Webmail</span><span class="en">Gmail / SMTP / Webmail</span></button>
+            <button type="button" class="vf-btn active" data-vf="all"><span class="th">ทั้งหมด (All Advisories)</span><span class="en">All Advisories</span><span class="ko">전체 권고</span></button>
+            <button type="button" class="vf-btn" data-vf="CRITICAL"><span class="th">วิกฤต (Critical CVSS 9.0+)</span><span class="en">Critical (CVSS 9.0+)</span><span class="ko">치명적 (CVSS 9.0+)</span></button>
+            <button type="button" class="vf-btn" data-vf="KEV"><span class="th">ถูกโจมตีจริง (CISA KEV)</span><span class="en">Actively Exploited (CISA KEV)</span><span class="ko">실제 악용 사례 확인 (CISA KEV)</span></button>
+            <button type="button" class="vf-btn" data-vf="outlook"><span class="th">Microsoft Outlook / Exchange</span><span class="en">Outlook / Exchange</span><span class="ko">Outlook / Exchange</span></button>
+            <button type="button" class="vf-btn" data-vf="smtp"><span class="th">Gmail / SMTP / Webmail</span><span class="en">Gmail / SMTP / Webmail</span><span class="ko">Gmail / SMTP / 웹메일</span></button>
           </div>
           <div class="search-wrap" style="flex:0 1 280px;">
             <input type="search" class="search-in" id="vulnSearchInput" placeholder="ค้นหา CVE, MonikerLink, Outlook, BEC...">
@@ -841,7 +842,7 @@ https://emailtofolder.com/api/email-vulnerabilities.xml</pre>
   </section>
 </main>
 
-<div class="gh"><a href="https://github.com/AJter0/emailtofolder" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="th">เว็บไซต์นี้โฮสต์ด้วย GitHub</span><span class="en">This website is hosted on GitHub</span></a></div>
+<div class="gh"><a href="https://github.com/AJter0/emailtofolder" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="th">เว็บไซต์นี้โฮสต์ด้วย GitHub</span><span class="en">This website is hosted on GitHub</span><span class="ko">이 웹사이트는 GitHub에서 호스팅됩니다</span></a></div>
 <footer class="dk"><div class="wrap"><div>© 2026 Email to Folder Dev Team · emailtofolder.com</div><div>Bangkok, Thailand · 094-562-0859</div></div></footer>
 
 <script src="api/email-security-api.js"></script>
@@ -1060,10 +1061,14 @@ https://emailtofolder.com/api/email-vulnerabilities.xml</pre>
   var feedLogs = [];
 
   var h = document.documentElement, l = 'th';
-  try{ var s = localStorage.getItem('lang'); if(s==='th'||s==='en') l=s; }catch(e){}
+  try{ var s = localStorage.getItem('lang'); if(s==='th'||s==='en'||s==='ko') l=s; }catch(e){}
   function setLang(x){
     h.lang = x;
     try{ localStorage.setItem('lang', x); }catch(e){}
+    var bs = document.getElementById('brandSearch');
+    if(bs) bs.placeholder = x === 'th' ? 'ค้นหาภูมิภาค เมือง หรือรหัสเซิร์ฟเวอร์...' : x === 'ko' ? '지역, 도시 또는 서버 코드 검색...' : 'Search region, city or server code...';
+    var di = document.getElementById('domainInput');
+    if(di) di.placeholder = x === 'th' ? 'เช่น company.co.th, gmail.com, outlook.com, office365.com' : x === 'ko' ? '예: company.co.kr, gmail.com, outlook.com, office365.com' : 'e.g. company.com, gmail.com, outlook.com, office365.com';
     renderGrid();
     renderWorldMap();
     if(typeof renderVulnFeed === 'function') renderVulnFeed();
@@ -1320,15 +1325,17 @@ https://emailtofolder.com/api/email-vulnerabilities.xml</pre>
 
   function getCardHTML(p){
     var st = STATE[p.id];
-    var isTh = document.documentElement.lang === 'th';
+    var lang = document.documentElement.lang;
+    var isTh = lang === 'th';
+    var isKo = lang === 'ko';
     var badgeCls = st.status === 'up' ? 'up' : st.status === 'warn' ? 'warn' : st.status === 'down' ? 'down' : 'wait';
     var badgeTxt = st.status === 'up'
-      ? (isTh ? 'ปกติ (Operational)' : 'Operational')
+      ? (isTh ? 'ปกติ (Operational)' : isKo ? '정상 (Operational)' : 'Operational')
       : st.status === 'warn'
-      ? (isTh ? 'ตอบสนองช้า' : 'Slow / Degraded')
+      ? (isTh ? 'ตอบสนองช้า' : isKo ? '응답 지연' : 'Slow / Degraded')
       : st.status === 'down'
-      ? (isTh ? 'ขัดข้อง (Down)' : 'Outage / Down')
-      : (isTh ? 'กำลังเช็ค...' : 'Probing...');
+      ? (isTh ? 'ขัดข้อง (Down)' : isKo ? '장애 (Down)' : 'Outage / Down')
+      : (isTh ? 'กำลังเช็ค...' : isKo ? '점검 중...' : 'Probing...');
 
     var latTxt = st.latency !== null ? (st.latency + ' ms') : (st.status === 'wait' ? '...' : 'MX Active');
 
@@ -1344,15 +1351,15 @@ https://emailtofolder.com/api/email-vulnerabilities.xml</pre>
         '<div class="st-badge '+badgeCls+'"><span class="dot"></span><span>'+badgeTxt+'</span></div>' +
       '</div>' +
       '<div class="p-metrics">' +
-        '<div><span class="pm-lbl">'+(isTh?'ความเร็ว Ping (Edge)':'Edge Latency')+'</span><span class="pm-val">'+esc(latTxt)+'</span></div>' +
-        '<div><span class="pm-lbl">'+(isTh?'เซิร์ฟเวอร์ MX ต้นทาง':'Origin MX Host')+'</span><span class="pm-val" title="'+esc(p.mxHost)+'">'+esc(p.mxHost)+'</span></div>' +
+        '<div><span class="pm-lbl">'+(isTh?'ความเร็ว Ping (Edge)':isKo?'엣지 핑 속도':'Edge Latency')+'</span><span class="pm-val">'+esc(latTxt)+'</span></div>' +
+        '<div><span class="pm-lbl">'+(isTh?'เซิร์ฟเวอร์ MX ต้นทาง':isKo?'오리진 MX 호스트':'Origin MX Host')+'</span><span class="pm-val" title="'+esc(p.mxHost)+'">'+esc(p.mxHost)+'</span></div>' +
       '</div>' +
       '<div class="uptime-bars" title="24-Hour Origin Availability">'+buildUptimeBars(p.id, st.status)+'</div>' +
       '<div class="p-foot">' +
         '<span class="p-proto" title="'+esc(p.proto)+'">'+esc(p.city)+' · '+esc(p.proto)+'</span>' +
         '<div class="p-actions">' +
-          '<button type="button" class="retest-btn" data-retest="'+esc(p.id)+'">'+(isTh?'เช็คซ้ำ':'Test Ping')+'</button>' +
-          '<a href="'+esc(p.statusUrl)+'" target="_blank" rel="noopener" class="p-link">'+(isTh?'หน้าสถานะ ↗':'Status ↗')+'</a>' +
+          '<button type="button" class="retest-btn" data-retest="'+esc(p.id)+'">'+(isTh?'เช็คซ้ำ':isKo?'재측정':'Test Ping')+'</button>' +
+          '<a href="'+esc(p.statusUrl)+'" target="_blank" rel="noopener" class="p-link">'+(isTh?'หน้าสถานะ ↗':isKo?'상태 ↗':'Status ↗')+'</a>' +
         '</div>' +
       '</div>' +
     '</div>';

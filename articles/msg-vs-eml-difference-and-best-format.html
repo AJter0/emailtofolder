@@ -27,7 +27,7 @@
 
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <link rel="icon" type="image/png" href="../favicon.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Prompt:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Prompt:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap">
 
 <!-- Structured Data (JSON-LD Article & Breadcrumb) -->
 <script type="application/ld+json">
@@ -91,7 +91,7 @@ html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px)
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Prompt,system-ui,sans-serif;line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 html[lang=th] body{font-family:Prompt,Inter,system-ui,sans-serif}
-html[lang=th] .en,html[lang=en] .th{display:none}
+html[lang=th] .en,html[lang=th] .ko,html[lang=en] .th,html[lang=en] .ko,html[lang=ko] .th,html[lang=ko] .en{display:none}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:880px;margin:0 auto;padding:0 22px}
 .grad{background:linear-gradient(100deg,var(--brand),var(--teal) 50%,var(--vio));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite}
@@ -111,7 +111,7 @@ a{color:inherit;text-decoration:none}
 .r{display:flex;gap:8px;align-items:center}
 .lang{display:flex;background:var(--bg2);border-radius:999px;padding:2px}
 .lang button{border:0;background:none;color:var(--mute);font-weight:600;font-size:12px;font-family:inherit;padding:5px 11px;border-radius:999px;cursor:pointer;transition:.3s}
-html[lang=th] [data-l=th],html[lang=en] [data-l=en]{background:var(--ink);color:var(--bg)}
+html[lang=th] [data-l=th],html[lang=en] [data-l=en],html[lang=ko] [data-l=ko]{background:var(--ink);color:var(--bg)}
 .btn{position:relative;overflow:hidden;display:inline-block;background:var(--brand);color:#fff;padding:12px 24px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .3s,box-shadow .3s}
 .btn:hover{transform:scale(1.05);box-shadow:0 10px 40px rgba(10,132,255,.5)}
 .btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);animation:shim 3.5s infinite}
@@ -173,7 +173,8 @@ html[lang=en] .nav{font-family:'Inter','Prompt',system-ui,-apple-system,sans-ser
 .nav .r{display:flex;gap:8px;align-items:center;flex-shrink:0}
 .nav .lang{display:flex;background:#f5f5f7;border-radius:999px;padding:2px}
 .nav .lang button{border:0;background:none;color:#6e6e73;font-weight:600;font-size:12px;font-family:inherit;padding:5px 11px;border-radius:999px;cursor:pointer;transition:.3s;line-height:1.4}
-html[lang=th] .nav [data-l=th],html[lang=en] .nav [data-l=en]{background:#1d1d1f;color:#ffffff}
+html[lang=th] .nav [data-l=th],html[lang=en] .nav [data-l=en],html[lang=ko] .nav [data-l=ko]{background:#1d1d1f;color:#ffffff}
+html[lang=ko] body,html[lang=ko] button,html[lang=ko] input,html[lang=ko] select,html[lang=ko] textarea,html[lang=ko] .nav{font-family:'Noto Sans KR','Inter','Prompt',system-ui,-apple-system,sans-serif}
 .nav .btn.sm{position:relative;overflow:hidden;display:inline-block;color:#fff;padding:9px 18px;border-radius:999px;font-weight:600;font-size:13px;line-height:1.4;text-decoration:none;white-space:nowrap;transition:transform .3s,box-shadow .3s}
 .nav .btn.sm:hover{transform:scale(1.04);box-shadow:0 10px 34px rgba(10,132,255,.45)}
 @media(max-width:1120px){.nav .links{gap:9px;font-size:12px}}
@@ -185,30 +186,30 @@ html[lang=th] .nav [data-l=th],html[lang=en] .nav [data-l=en]{background:#1d1d1f
     <div id="bar"></div>
   <div class="nav">
 <a href="../#top" class="logo"><img src="../favicon.svg" class="logo-mark" alt="Email to Folder Logo" width="28" height="28"><span class="logo-txt">emailtofolder<span class="logo-tld">.com</span></span></a>
-<div class="links"><a href="../#features"><span class="th">จุดเด่น</span><span class="en">Features</span></a><a href="../#how"><span class="th">วิธีทำงาน</span><span class="en">How it works</span></a><a href="../status.html"><span class="th">สถานะอีเมล</span><span class="en">Status</span></a><a href="../extension.html"><span class="th">ส่วนขยาย Chrome</span><span class="en">Chrome Plugin</span></a><a href="../infographic.html"><span class="th">อินโฟกราฟิก</span><span class="en">Infographic</span></a><a href="./" class="active"><span class="th">บทความ</span><span class="en">Articles</span></a><a href="../game.html"><span class="th">มินิเกม</span><span class="en">Mini Game</span></a><a href="../#download"><span class="th">ดาวน์โหลด</span><span class="en">Download</span></a><a href="../#contact"><span class="th">ติดต่อ</span><span class="en">Contact</span></a></div>
-<div class="r"><div class="lang"><button data-l="th">TH</button><button data-l="en">EN</button></div><a class="btn sm" href="../#download" style="background:linear-gradient(135deg,var(--brand),var(--vio))"><span class="th">ดาวน์โหลดฟรี</span><span class="en">Free Download</span></a></div>
+<div class="links"><a href="../#features"><span class="th">จุดเด่น</span><span class="en">Features</span><span class="ko">주요 기능</span></a><a href="../#how"><span class="th">วิธีทำงาน</span><span class="en">How it works</span><span class="ko">작동 방식</span></a><a href="../status.html"><span class="th">สถานะอีเมล</span><span class="en">Status</span><span class="ko">서버 상태</span></a><a href="../extension.html"><span class="th">ส่วนขยาย Chrome</span><span class="en">Chrome Plugin</span><span class="ko">Chrome 확장 프로그램</span></a><a href="../infographic.html"><span class="th">อินโฟกราฟิก</span><span class="en">Infographic</span><span class="ko">인포그래픽</span></a><a href="./" class="active"><span class="th">บทความ</span><span class="en">Articles</span><span class="ko">기술 문서</span></a><a href="../game.html"><span class="th">มินิเกม</span><span class="en">Mini Game</span><span class="ko">미니게임</span></a><a href="../#download"><span class="th">ดาวน์โหลด</span><span class="en">Download</span><span class="ko">다운로드</span></a><a href="../#contact"><span class="th">ติดต่อ</span><span class="en">Contact</span><span class="ko">문의하기</span></a></div>
+<div class="r"><div class="lang"><button data-l="th">TH</button><button data-l="en">EN</button><button data-l="ko">KO</button></div><a class="btn sm" href="../#download" style="background:linear-gradient(135deg,var(--brand),var(--vio))"><span class="th">ดาวน์โหลดฟรี</span><span class="en">Free Download</span><span class="ko">무료 다운로드</span></a></div>
 </div>
 
 <main class="wrap">
   <section class="hero">
     <div class="breadcrumb">
-      <a href="../index.html"><span class="th">หน้าแรก</span><span class="en">Home</span></a>
+      <a href="../index.html"><span class="th">หน้าแรก</span><span class="en">Home</span><span class="ko">홈</span></a>
       <span>/</span>
-      <a href="index.html"><span class="th">บทความ</span><span class="en">Articles</span></a>
+      <a href="index.html"><span class="th">บทความ</span><span class="en">Articles</span><span class="ko">기술 문서</span></a>
       <span>/</span>
       <span>MSG vs EML</span>
     </div>
     <div class="badge">
       <span class="th">Storage & Formats</span>
-      <span class="en">Storage & Formats</span>
+      <span class="en">Storage & Formats</span><span class="ko">스토리지 & 파일 형식</span>
     </div>
     <h1>
       <span class="th">.MSG vs .EML ต่างกันอย่างไร? เลือกฟอร์แมตไหนดีสำหรับการจัดเก็บอีเมลระยะยาว</span>
-      <span class="en">MSG vs EML: What is the Difference and Which Format is Best for Email Archiving?</span>
+      <span class="en">MSG vs EML: What is the Difference and Which Format is Best for Email Archiving?</span><span class="ko">MSG vs EML: 차이점은 무엇이며 이메일 아카이빙에 가장 적합한 형식은?</span>
     </h1>
     <div class="meta">
-      <span><span class="th">25 ต.ค. 2026</span><span class="en">Oct 25, 2026</span></span>
-      <span><span class="th">อ่าน 6 นาที</span><span class="en">6 min read</span></span>
+      <span><span class="th">25 ต.ค. 2026</span><span class="en">Oct 25, 2026</span><span class="ko">2026년 10월 25일</span></span>
+      <span><span class="th">อ่าน 6 นาที</span><span class="en">6 min read</span><span class="ko">6분 분량</span></span>
       <span>Email to Folder Tech Team</span>
     </div>
   </section>
@@ -216,77 +217,77 @@ html[lang=th] .nav [data-l=th],html[lang=en] .nav [data-l=en]{background:#1d1d1f
   <article class="content">
     <p>
       <span class="th">เมื่อองค์กรตัดสินใจที่จะสำรองอีเมล (Email Archiving) หรือดึงอีเมลออกมาเก็บไว้ในฮาร์ดดิสก์และเซิร์ฟเวอร์ NAS คำถามสำคัญที่สุดที่ฝ่ายไอทีและผู้ดูแลระบบมักจะพบคือ <strong>"เราควรบันทึกอีเมลเป็นไฟล์ .MSG หรือ .EML ดี?"</strong> ทั้งสองฟอร์แมตมีความแตกต่างกันอย่างมีนัยสำคัญ ทั้งในแง่ของสถาปัตยกรรมไฟล์ ความเข้ากันได้ข้ามระบบ (Cross-platform compatibility) และมาตรฐานทางกฎหมายสำหรับการตรวจสอบ (Compliance / e-Discovery)</span>
-      <span class="en">When organizations decide to archive emails to local hard drives or NAS servers, the primary architectural question is: <strong>"Should we save emails as .MSG or .EML files?"</strong> Both formats have significant differences in file architecture, cross-platform interoperability, and legal compliance (e-Discovery).</span>
+      <span class="en">When organizations decide to archive emails to local hard drives or NAS servers, the primary architectural question is: <strong>"Should we save emails as .MSG or .EML files?"</strong> Both formats have significant differences in file architecture, cross-platform interoperability, and legal compliance (e-Discovery).</span><span class="ko">기업에서 이메일을 로컬 하드 드라이브나 NAS 서버에 아카이빙하기로 결정할 때 가장 먼저 직면하는 아키텍처 질문은 <strong>"이메일을 .MSG 형식으로 저장할 것인가, .EML 형식으로 저장할 것인가?"</strong>입니다. 두 형식은 파일 구조, 운영체제 간 호환성, 법적 증거 능력(e-Discovery)에서 중요한 차이가 있습니다.</span>
     </p>
 
     <h2>
       <span class="th">1. รู้จักไฟล์ .MSG (Microsoft Outlook Message Format)</span>
-      <span class="en">1. Understanding .MSG Format</span>
+      <span class="en">1. Understanding .MSG Format</span><span class="ko">1. .MSG 형식 이해하기</span>
     </h2>
     <p>
       <span class="th">ไฟล์ <strong>.MSG</strong> เป็นฟอร์แมตกรรมสิทธิ์ของ Microsoft (Proprietary Format) ที่ถูกสร้างขึ้นสำหรับโปรแกรม Microsoft Outlook โดยเฉพาะ โครงสร้างภายในใช้เทคโนโลยี <em>OLE Compound File (CFBF)</em> หรือ Structured Storage ซึ่งเปรียบเสมือนระบบไฟล์จำลองขนาดเล็กภายในไฟล์เดียว</span>
-      <span class="en">The <strong>.MSG</strong> file format is a proprietary Microsoft specification designed natively for Microsoft Outlook. Under the hood, it uses the OLE Compound File (CFBF) binary structure—essentially an entire miniature file system inside one file.</span>
+      <span class="en">The <strong>.MSG</strong> file format is a proprietary Microsoft specification designed natively for Microsoft Outlook. Under the hood, it uses the OLE Compound File (CFBF) binary structure—essentially an entire miniature file system inside one file.</span><span class="ko"><strong>.MSG</strong> 파일 형식은 Microsoft Outlook을 위해 설계된 Microsoft 고유의 독점 사양입니다. 내부적으로 OLE 복합 파일(CFBF) 바이너리 구조를 사용하여 하나의 파일 안에 작은 파일 시스템을 담고 있습니다.</span>
     </p>
     <ul>
-      <li><span class="th"><strong>ข้อดี:</strong> เก็บข้อมูลเฉพาะของ Microsoft Exchange/Outlook ได้ครบถ้วน 100% เช่น ข้อมูลนัดหมายปฏิทิน (Appointments), งานที่มอบหมาย (Tasks), รายชื่อผู้ติดต่อ (Contacts), และสถานะ Voting buttons</span><span class="en"><strong>Pros:</strong> Preserves 100% of Outlook-specific properties, such as calendar invites, tasks, voting buttons, and full MAPI properties.</span></li>
-      <li><span class="th"><strong>ข้อเสีย:</strong> เป็น Binary Format ที่เปิดอ่านได้ยากบน macOS, Linux หรือมือถือ หากไม่มีโปรแกรม Microsoft Outlook ติดตั้งอยู่ และโปรแกรม Third-party ทั่วไปมักมีปัญหาในการแกะอ่าน</span><span class="en"><strong>Cons:</strong> Proprietary binary format that is difficult to open on macOS, Linux, or mobile devices without dedicated Outlook software or expensive viewers.</span></li>
+      <li><span class="th"><strong>ข้อดี:</strong> เก็บข้อมูลเฉพาะของ Microsoft Exchange/Outlook ได้ครบถ้วน 100% เช่น ข้อมูลนัดหมายปฏิทิน (Appointments), งานที่มอบหมาย (Tasks), รายชื่อผู้ติดต่อ (Contacts), และสถานะ Voting buttons</span><span class="en"><strong>Pros:</strong> Preserves 100% of Outlook-specific properties, such as calendar invites, tasks, voting buttons, and full MAPI properties.</span><span class="ko"><strong>장점:</strong> 일정 초대, 작업, 투표 버튼 및 전체 MAPI 속성과 같은 Outlook 전용 속성을 100% 그대로 보존합니다.</span></li>
+      <li><span class="th"><strong>ข้อเสีย:</strong> เป็น Binary Format ที่เปิดอ่านได้ยากบน macOS, Linux หรือมือถือ หากไม่มีโปรแกรม Microsoft Outlook ติดตั้งอยู่ และโปรแกรม Third-party ทั่วไปมักมีปัญหาในการแกะอ่าน</span><span class="en"><strong>Cons:</strong> Proprietary binary format that is difficult to open on macOS, Linux, or mobile devices without dedicated Outlook software or expensive viewers.</span><span class="ko"><strong>단점:</strong> 독점 바이너리 형식이므로 전용 Outlook 소프트웨어나 별도 뷰어 없이는 macOS, Linux 또는 모바일 기기에서 열기 어렵습니다.</span></li>
     </ul>
 
     <h2>
       <span class="th">2. รู้จักไฟล์ .EML (Electronic Mail Format)</span>
-      <span class="en">2. Understanding .EML Format</span>
+      <span class="en">2. Understanding .EML Format</span><span class="ko">2. .EML 형식 이해하기</span>
     </h2>
     <p>
       <span class="th">ไฟล์ <strong>.EML</strong> เป็นมาตรฐานสากลแบบเปิด (Open Internet Standard) ตามข้อกำหนด RFC 822 และ RFC 5322 (MIME Standard) โครงสร้างของไฟล์ .EML เป็น <em>Plain Text (รหัสข้อความธรรมดา)</em> ที่สามารถเปิดดู Header และเนื้อหาได้ด้วยโปรแกรม Text Editor ใดๆ ก็ได้ เช่น Notepad, VS Code หรือ TextEdit</span>
-      <span class="en">The <strong>.EML</strong> format is an open Internet standard complying with RFC 822 and RFC 5322 (MIME). Structurally, an .EML file is plain text containing the full email headers, message body, and Base64-encoded attachments.</span>
+      <span class="en">The <strong>.EML</strong> format is an open Internet standard complying with RFC 822 and RFC 5322 (MIME). Structurally, an .EML file is plain text containing the full email headers, message body, and Base64-encoded attachments.</span><span class="ko"><strong>.EML</strong> 형식은 RFC 822 및 RFC 5322(MIME)를 준수하는 개방형 인터넷 표준입니다. 구조적으로 .EML 파일은 전체 이메일 헤더, 본문 및 Base64로 인코딩된 첨부파일을 포함하는 일반 텍스트 파일입니다.</span>
     </p>
     <ul>
-      <li><span class="th"><strong>ข้อดี:</strong> ความเข้ากันได้สูงสุดระดับสากล รองรับทั้ง Outlook, Mozilla Thunderbird, Apple Mail (Mac/iPhone), Windows Mail และเบราว์เซอร์ส่วนใหญ่ และไม่มีความเสี่ยงเรื่อง Vendor Lock-in</span><span class="en"><strong>Pros:</strong> Maximum universal compatibility. Works natively on Windows, macOS, Linux, iOS, and Android. Supported by Thunderbird, Apple Mail, Outlook, and even web browsers.</span></li>
-      <li><span class="th"><strong>ข้อเสีย:</strong> ข้อมูล MAPI หรือฟีเจอร์เฉพาะของ Outlook Exchange บางอย่าง (เช่น ปุ่มกดโหวต Voting) อาจไม่ถูกแปลงมาด้วย</span><span class="en"><strong>Cons:</strong> Proprietary Outlook-only features (such as custom form designs or voting button states) are not natively stored in standard MIME headers.</span></li>
+      <li><span class="th"><strong>ข้อดี:</strong> ความเข้ากันได้สูงสุดระดับสากล รองรับทั้ง Outlook, Mozilla Thunderbird, Apple Mail (Mac/iPhone), Windows Mail และเบราว์เซอร์ส่วนใหญ่ และไม่มีความเสี่ยงเรื่อง Vendor Lock-in</span><span class="en"><strong>Pros:</strong> Maximum universal compatibility. Works natively on Windows, macOS, Linux, iOS, and Android. Supported by Thunderbird, Apple Mail, Outlook, and even web browsers.</span><span class="ko"><strong>장점:</strong> 최고의 범용 호환성을 제공합니다. Windows, macOS, Linux, iOS, Android에서 기본 지원되며 Thunderbird, Apple Mail, Outlook 및 웹 브라우저에서도 바로 열 수 있습니다.</span></li>
+      <li><span class="th"><strong>ข้อเสีย:</strong> ข้อมูล MAPI หรือฟีเจอร์เฉพาะของ Outlook Exchange บางอย่าง (เช่น ปุ่มกดโหวต Voting) อาจไม่ถูกแปลงมาด้วย</span><span class="en"><strong>Cons:</strong> Proprietary Outlook-only features (such as custom form designs or voting button states) are not natively stored in standard MIME headers.</span><span class="ko"><strong>단점:</strong> 사용자 지정 양식이나 투표 버튼 상태와 같은 일부 Outlook 전용 기능은 표준 MIME 헤더에 저장되지 않습니다.</span></li>
     </ul>
 
     <h2>
       <span class="th">3. ตารางเปรียบเทียบหมัดต่อหมัด: MSG vs EML</span>
-      <span class="en">3. Head-to-Head Comparison: MSG vs EML</span>
+      <span class="en">3. Head-to-Head Comparison: MSG vs EML</span><span class="ko">3. 핵심 비교: MSG vs EML</span>
     </h2>
 
     <div class="table-box">
       <table>
         <thead>
           <tr>
-            <th><span class="th">คุณสมบัติ</span><span class="en">Feature</span></th>
-            <th><span class="th">.MSG (Microsoft)</span><span class="en">.MSG (Microsoft)</span></th>
-            <th><span class="th">.EML (MIME RFC 5322)</span><span class="en">.EML (MIME RFC 5322)</span></th>
+            <th><span class="th">คุณสมบัติ</span><span class="en">Feature</span><span class="ko">비교 항목</span></th>
+            <th><span class="th">.MSG (Microsoft)</span><span class="en">.MSG (Microsoft)</span><span class="ko">.MSG (Microsoft)</span></th>
+            <th><span class="th">.EML (MIME RFC 5322)</span><span class="en">.EML (MIME RFC 5322)</span><span class="ko">.EML (MIME RFC 5322)</span></th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td><strong><span class="th">สถาปัตยกรรมไฟล์</span><span class="en">File Structure</span></strong></td>
+            <td><strong><span class="th">สถาปัตยกรรมไฟล์</span><span class="en">File Structure</span><span class="ko">파일 구조</span></strong></td>
             <td>Binary OLE / CFBF</td>
             <td>Plain Text / MIME Base64</td>
           </tr>
           <tr>
-            <td><strong><span class="th">มาตรฐานสากล</span><span class="en">Standardization</span></strong></td>
+            <td><strong><span class="th">มาตรฐานสากล</span><span class="en">Standardization</span><span class="ko">표준화 여부</span></strong></td>
             <td>Proprietary (Microsoft)</td>
             <td>Open Standard (RFC 5322)</td>
           </tr>
           <tr>
-            <td><strong><span class="th">การเปิดอ่านบน macOS / Linux</span><span class="en">macOS / Linux Support</span></strong></td>
+            <td><strong><span class="th">การเปิดอ่านบน macOS / Linux</span><span class="en">macOS / Linux Support</span><span class="ko">macOS / Linux 지원</span></strong></td>
             <td>ต้องใช้ซอฟต์แวร์แปลงไฟล์</td>
             <td>รองรับ Native ทันที</td>
           </tr>
           <tr>
-            <td><strong><span class="th">การค้นหาข้อความ (OS Search Indexing)</span><span class="en">Search Indexing</span></strong></td>
+            <td><strong><span class="th">การค้นหาข้อความ (OS Search Indexing)</span><span class="en">Search Indexing</span><span class="ko">검색 인덱싱 속도</span></strong></td>
             <td>ต้องการ Outlook IFilter เสริม</td>
             <td>ค้นหาได้รวดเร็วระดับข้อความ</td>
           </tr>
           <tr>
-            <td><strong><span class="th">การยอมรับใน e-Discovery & กฎหมาย</span><span class="en">Legal / e-Discovery</span></strong></td>
+            <td><strong><span class="th">การยอมรับใน e-Discovery & กฎหมาย</span><span class="en">Legal / e-Discovery</span><span class="ko">법적 증거 / e-Discovery</span></strong></td>
             <td>ดีมากในคดีฝั่ง Microsoft Enterprise</td>
             <td>มาตรฐานระดับโลกสำหรับการสืบสวนดิจิทัล</td>
           </tr>
           <tr>
-            <td><strong><span class="th">การจัดเก็บระยะยาว (10+ ปีขึ้นไป)</span><span class="en">Long-term Archiving</span></strong></td>
+            <td><strong><span class="th">การจัดเก็บระยะยาว (10+ ปีขึ้นไป)</span><span class="en">Long-term Archiving</span><span class="ko">장기 아카이빙 적합성</span></strong></td>
             <td>เสี่ยงต่อการเปลี่ยนเวอร์ชันซอฟต์แวร์</td>
             <td>ปลอดภัยสูงสุด ไม่มีวันตกรุ่น</td>
           </tr>
@@ -296,10 +297,10 @@ html[lang=th] .nav [data-l=th],html[lang=en] .nav [data-l=en]{background:#1d1d1f
 
     <h2>
       <span class="th">4. เลือกฟอร์แมตไหนดีสำหรับองค์กรของคุณ?</span>
-      <span class="en">4. Which Format Should Your Organization Choose?</span>
+      <span class="en">4. Which Format Should Your Organization Choose?</span><span class="ko">4. 우리 조직은 어떤 형식을 선택해야 할까요?</span>
     </h2>
     <div class="callout">
-      <strong><span class="th">คำแนะนำจากทีมวิศวกร Email to Folder:</span><span class="en">Recommendation from Email to Folder Engineers:</span></strong>
+      <strong><span class="th">คำแนะนำจากทีมวิศวกร Email to Folder:</span><span class="en">Recommendation from Email to Folder Engineers:</span><span class="ko">Email to Folder 엔지니어 팀의 권장 사항:</span></strong>
       <span class="th">
         1. <strong>เลือก .EML:</strong> หากคุณต้องการเก็บสำรองระยะยาว (Archive), ใช้เซิร์ฟเวอร์ NAS เพื่อแชร์ไฟล์ให้หลายแผนกที่มีทั้งผู้ใช้ Windows และ Mac, หรือต้องการค้นหาเนื้อหาอีเมลอย่างรวดเร็วผ่าน Windows Search / Everything<br>
         2. <strong>เลือก .MSG:</strong> หากองค์กรของคุณใช้งาน Microsoft 365 / Exchange แบบ 100% และต้องการความมั่นใจว่าข้อมูลนัดหมายปฏิทินและการประชุมจะถูกบันทึกไว้อย่างสมบูรณ์แบบเสมือนเปิดจาก Outlook
@@ -307,32 +308,35 @@ html[lang=th] .nav [data-l=th],html[lang=en] .nav [data-l=en]{background:#1d1d1f
       <span class="en">
         1. <strong>Choose .EML:</strong> If you are archiving for the long term, storing onto shared NAS drives accessed by mixed Mac/Windows teams, or require rapid indexing across multiple search tools.<br>
         2. <strong>Choose .MSG:</strong> If your enterprise is strictly running Microsoft 365 / Outlook on all workstations and you prioritize exact Exchange calendar and task state fidelity.
+      </span><span class="ko">
+        1. <strong>.EML 선택:</strong> 장기 보관이 목적이거나, Mac과 Windows를 혼용하는 팀이 공유 NAS 드라이브에 저장하거나, 다양한 검색 도구에서 빠른 인덱싱이 필요한 경우 권장합니다.<br>
+        2. <strong>.MSG 선택:</strong> 전사 모든 PC가 Microsoft 365 / Outlook Classic 환경으로 통일되어 있고 Exchange 일정 및 작업 상태의 완벽한 보존이 최우선인 경우 권장합니다.
       </span>
     </div>
 
     <h2>
       <span class="th">5. วิธีแปลงและจัดเก็บอัตโนมัติด้วย Email to Folder</span>
-      <span class="en">5. Automated Archiving with Email to Folder</span>
+      <span class="en">5. Automated Archiving with Email to Folder</span><span class="ko">5. Email to Folder를 통한 자동 아카이빙</span>
     </h2>
     <p>
       <span class="th">โปรแกรม <strong>Email to Folder</strong> ได้รับการออกแบบมาเพื่อแก้ปัญหานี้โดยเฉพาะ โดยรองรับการบันทึกอีเมลเป็นไฟล์ .EML มาตรฐานสากล พร้อมดึงไฟล์แนบ (Attachments) แยกออกมาเป็นไฟล์จริงไว้ในโฟลเดอร์เดียวกันโดยอัตโนมัติ ทำให้ผู้ใช้สามารถเปิดดูไฟล์เอกสาร PDF หรือ Excel ได้ทันทีโดยไม่ต้องเปิดโปรแกรมอีเมล</span>
-      <span class="en"><strong>Email to Folder</strong> solves this dilemma by automatically downloading emails in universal .EML format while extracting original attachments into matching categorized directories. Users can view documents directly without opening email clients.</span>
+      <span class="en"><strong>Email to Folder</strong> solves this dilemma by automatically downloading emails in universal .EML format while extracting original attachments into matching categorized directories. Users can view documents directly without opening email clients.</span><span class="ko"><strong>Email to Folder</strong>는 이메일을 범용 .EML 및 .MSG 형식으로 자동 저장함과 동시에 원본 첨부파일을 카테고리별 폴더로 즉시 추출하여 이 문제를 완벽히 해결합니다. 사용자는 이메일 클라이언트를 열지 않고도 문서를 바로 확인할 수 있습니다.</span>
     </p>
 
     <div class="cta-box">
-      <h3><span class="th">เริ่มต้นจัดระเบียบและสำรองอีเมลอย่างมืออาชีพ</span><span class="en">Start Organizing and Archiving Emails Professionally</span></h3>
-      <p><span class="th">ดาวน์โหลด Email to Folder ฟรี แยกไฟล์แนบ เก็บลงโฟลเดอร์อัตโนมัติ ปลอดภัยบนเครื่องของคุณ 100%</span><span class="en">Download Email to Folder for free. Extract attachments and archive emails safely on your local machine.</span></p>
-      <a href="../index.html#download" class="btn"><span class="th">ดาวน์โหลดโปรแกรมฟรี</span><span class="en">Download Free Tool</span></a>
+      <h3><span class="th">เริ่มต้นจัดระเบียบและสำรองอีเมลอย่างมืออาชีพ</span><span class="en">Start Organizing and Archiving Emails Professionally</span><span class="ko">전문적인 이메일 정리 및 아카이빙을 지금 시작하세요</span></h3>
+      <p><span class="th">ดาวน์โหลด Email to Folder ฟรี แยกไฟล์แนบ เก็บลงโฟลเดอร์อัตโนมัติ ปลอดภัยบนเครื่องของคุณ 100%</span><span class="en">Download Email to Folder for free. Extract attachments and archive emails safely on your local machine.</span><span class="ko">Email to Folder를 무료로 다운로드하세요. 첨부파일을 추출하고 로컬 PC에 안전하게 이메일을 보관할 수 있습니다.</span></p>
+      <a href="../index.html#download" class="btn"><span class="th">ดาวน์โหลดโปรแกรมฟรี</span><span class="en">Download Free Tool</span><span class="ko">무료 도구 다운로드</span></a>
     </div>
   </article>
 
-  <div class="gh"><a href="https://github.com" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="th">เว็บไซต์นี้โฮสต์ด้วย GitHub</span><span class="en">This website is hosted on GitHub</span></a></div>
+  <div class="gh"><a href="https://github.com" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="th">เว็บไซต์นี้โฮสต์ด้วย GitHub</span><span class="en">This website is hosted on GitHub</span><span class="ko">이 웹사이트는 GitHub에서 호스팅됩니다</span></a></div>
   <footer class="dk"><div class="wrap"><div>© 2026 Email to Folder Dev Team · emailtofolder.com</div><div>Bangkok, Thailand · 094-562-0859</div></div></footer>
 
   <script>
     (function(){
       var h=document.documentElement,l="th";
-      try{var s=localStorage.getItem("lang");if(s==="th"||s==="en")l=s}catch(e){}
+      try{var s=localStorage.getItem("lang");if(s==="th"||s==="en"||s==="ko")l=s}catch(e){}
       function set(x){h.lang=x;try{localStorage.setItem("lang",x)}catch(e){}}
       set(l);
       document.querySelectorAll(".lang button").forEach(function(b){b.onclick=function(){set(b.dataset.l)}});
